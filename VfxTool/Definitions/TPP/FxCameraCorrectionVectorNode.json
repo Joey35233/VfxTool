@@ -6,11 +6,11 @@
       "type": "float"
     },
     {
-      "name": "3792722204",
+      "name": "correctionType",
       "type": "uint32"
     },
     {
-      "name": "3128717630",
+      "name": "positionOffsetLength",
       "type": "float"
     },
     {

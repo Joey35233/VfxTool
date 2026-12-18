@@ -2,7 +2,7 @@
   "name": "FxOldVersionMaterialNode",
   "properties": [
     {
-      "name": "3724678669",
+      "name": "blendMode",
       "type": "uint32"
     },
     {

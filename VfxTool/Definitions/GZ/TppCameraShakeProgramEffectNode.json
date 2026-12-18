@@ -10,11 +10,11 @@
       "type": "uint32"
     },
     {
-      "name": "3272917691",
+      "name": "emitType",
       "type": "uint32"
     },
     {
-      "name": "4099701553",
+      "name": "frequencyScale",
       "type": "float"
     },
     {

@@ -14,11 +14,11 @@
       "type": "float"
     },
     {
-      "name": "3696679818",
+      "name": "alphaOffset",
       "type": "float"
     },
     {
-      "name": "1856251406",
+      "name": "alphaScale",
       "type": "float"
     },
     {
@@ -70,7 +70,7 @@
       "type": "uint32"
     },
     {
-      "name": "2359260809",
+      "name": "textureAnimeBlendTime",
       "type": "float"
     },
     {

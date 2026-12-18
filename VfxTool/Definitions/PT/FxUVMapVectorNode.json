@@ -2,19 +2,19 @@
   "name": "FxUVMapVectorNode",
   "properties": [
     {
-      "name": "2663753025",
+      "name": "divisionHeightGrid",
       "type": "uint32"
     },
     {
-      "name": "487723896",
+      "name": "divisionWidthGrid",
       "type": "uint32"
     },
     {
-      "name": "2930636785",
+      "name": "flipU",
       "type": "bool"
     },
     {
-      "name": "2418712811",
+      "name": "flipV",
       "type": "bool"
     },
     {

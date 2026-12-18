@@ -18,31 +18,31 @@
       "type": "float"
     },
     {
-      "name": "luminance",
+      "name": "1804078712",
       "type": "float"
     },
     {
-      "name": "maxExposure",
+      "name": "4053993707",
       "type": "float"
     },
     {
-      "name": "4228448047",
+      "name": "maxLuminanceScale",
       "type": "float"
     },
     {
-      "name": "minExposure",
+      "name": "scrollTexRepeatX",
       "type": "float"
     },
     {
-      "name": "2878798417",
+      "name": "scrollTexRepeatY",
       "type": "float"
     },
     {
-      "name": "325373566",
+      "name": "scrollTexScrollSpeed",
       "type": "float"
     },
     {
-      "name": "4152204778",
+      "name": "scrollTextureFile",
       "type": "string"
     },
     {

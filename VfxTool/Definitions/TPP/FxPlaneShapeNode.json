@@ -50,7 +50,7 @@
       "type": "uint32"
     },
     {
-      "name": "1310070412",
+      "name": "planeRot",
       "type": "Vector4"
     },
     {

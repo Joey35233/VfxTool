@@ -10,19 +10,19 @@
       "type": "bool"
     },
     {
-      "name": "2663753025",
+      "name": "divisionHeightGrid",
       "type": "uint32"
     },
     {
-      "name": "487723896",
+      "name": "divisionWidthGrid",
       "type": "uint32"
     },
     {
-      "name": "randomFlipU",
+      "name": "flipU",
       "type": "bool"
     },
     {
-      "name": "randomFlipV",
+      "name": "flipV",
       "type": "bool"
     },
     {

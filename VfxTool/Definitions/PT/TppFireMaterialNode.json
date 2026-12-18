@@ -2,7 +2,7 @@
   "name": "TppFireMaterialNode",
   "properties": [
     {
-      "name": "3781222617",
+      "name": "alphaDistortionPower",
       "type": "float"
     },
     {
@@ -30,11 +30,11 @@
       "type": "float"
     },
     {
-      "name": "2027074283",
+      "name": "alphaTextureFile",
       "type": "string"
     },
     {
-      "name": "628789848",
+      "name": "baseDistortionSpeed",
       "type": "float"
     },
     {
@@ -42,11 +42,11 @@
       "type": "uint32"
     },
     {
-      "name": "389356002",
+      "name": "bloomColor",
       "type": "Vector4"
     },
     {
-      "name": "1958272905",
+      "name": "bloomLuminance",
       "type": "float"
     },
     {
@@ -82,7 +82,7 @@
       "type": "float"
     },
     {
-      "name": "4270516354",
+      "name": "distortionTextureFile",
       "type": "string"
     },
     {
@@ -94,7 +94,7 @@
       "type": "float"
     },
     {
-      "name": "4228448047",
+      "name": "maxLuminanceScale",
       "type": "float"
     },
     {
@@ -102,7 +102,7 @@
       "type": "float"
     },
     {
-      "name": "2878798417",
+      "name": "minLuminanceScale",
       "type": "float"
     },
     {
@@ -118,7 +118,7 @@
       "type": "uint32"
     },
     {
-      "name": "2359260809",
+      "name": "textureAnimeBlendTime",
       "type": "float"
     },
     {

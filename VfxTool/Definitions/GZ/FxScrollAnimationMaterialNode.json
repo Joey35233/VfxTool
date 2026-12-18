@@ -30,19 +30,19 @@
       "type": "float"
     },
     {
-      "name": "2582261602",
+      "name": "scrollTexRepeatX",
       "type": "float"
     },
     {
-      "name": "528383223",
+      "name": "scrollTexRepeatY",
       "type": "float"
     },
     {
-      "name": "670195680",
+      "name": "scrollTexScrollSpeed",
       "type": "float"
     },
     {
-      "name": "4152204778",
+      "name": "scrollTextureFile",
       "type": "string"
     },
     {

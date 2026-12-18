@@ -2,15 +2,15 @@
   "name": "FxOrientationVectorNode",
   "properties": [
     {
-      "name": "3622744814",
+      "name": "angleX",
       "type": "float"
     },
     {
-      "name": "3933381822",
+      "name": "angleY",
       "type": "float"
     },
     {
-      "name": "4286608296",
+      "name": "angleZ",
       "type": "float"
     },
     {

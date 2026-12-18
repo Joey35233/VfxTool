@@ -6,7 +6,7 @@
       "type": "bool"
     },
     {
-      "name": "936199292",
+      "name": "enableFadeOut",
       "type": "bool"
     },
     {
@@ -30,11 +30,11 @@
       "type": "bool"
     },
     {
-      "name": "3819555546",
+      "name": "fadeOutCurveType",
       "type": "uint32"
     },
     {
-      "name": "3538725992",
+      "name": "fadeOutTimeSecond",
       "type": "float"
     },
     {

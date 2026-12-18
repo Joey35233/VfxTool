@@ -2,7 +2,7 @@
   "name": "FxWindEmitNode",
   "properties": [
     {
-      "name": "3272917691",
+      "name": "emitType",
       "type": "uint32"
     },
     {

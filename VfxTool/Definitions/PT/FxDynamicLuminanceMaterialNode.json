@@ -30,7 +30,7 @@
       "type": "float"
     },
     {
-      "name": "4228448047",
+      "name": "maxLuminanceScale",
       "type": "float"
     },
     {
@@ -38,7 +38,7 @@
       "type": "float"
     },
     {
-      "name": "2878798417",
+      "name": "minLuminanceScale",
       "type": "float"
     },
     {
