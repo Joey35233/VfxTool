@@ -110,7 +110,7 @@
       "type": "uint32"
     },
     {
-      "name": "1609540722",
+      "name": "lineOrbitNumPositionBuffer",
       "type": "uint32"
     },
     {
@@ -118,7 +118,7 @@
       "type": "float"
     },
     {
-      "name": "808249807",
+      "name": "lineOrbitStopUpdateByLimit",
       "type": "bool"
     },
     {

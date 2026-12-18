@@ -2,7 +2,7 @@
   "name": "FxTimeCurveVectorNode",
   "properties": [
     {
-      "name": "1954725936",
+      "name": "curveStyle",
       "type": "uint32"
     }
   ]

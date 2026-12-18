@@ -2,7 +2,7 @@
   "name": "FxReceiveVectorNode",
   "properties": [
     {
-      "name": "2491763085",
+      "name": "bufferingVector",
       "type": "bool"
     },
     {
