@@ -2,27 +2,27 @@
   "name": "FxGraphEmitNode",
   "properties": [
     {
-      "name": "2760125944",
+      "name": "bezierInnersX",
       "type": "float"
     },
     {
-      "name": "1768136223",
+      "name": "bezierInnersY",
       "type": "float"
     },
     {
-      "name": "2619248575",
+      "name": "bezierOutersX",
       "type": "float"
     },
     {
-      "name": "548128066",
+      "name": "bezierOutersY",
       "type": "float"
     },
     {
-      "name": "765669443",
+      "name": "handleDivides",
       "type": "uint32"
     },
     {
-      "name": "704862173",
+      "name": "palusMode",
       "type": "bool"
     },
     {
