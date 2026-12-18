@@ -2,11 +2,11 @@
   "name": "FxTrailShapeNode",
   "properties": [
     {
-      "name": "1779815185",
+      "name": "alphaExpandingScale",
       "type": "float"
     },
     {
-      "name": "2585535592",
+      "name": "alphaInverse",
       "type": "bool"
     },
     {
@@ -14,15 +14,15 @@
       "type": "float"
     },
     {
-      "name": "9062384",
+      "name": "attenuationLengthMax",
       "type": "float"
     },
     {
-      "name": "4193414775",
+      "name": "attenuationLengthMin",
       "type": "float"
     },
     {
-      "name": "3943557763",
+      "name": "attenuationMode",
       "type": "uint32"
     },
     {
@@ -42,7 +42,7 @@
       "type": "bool"
     },
     {
-      "name": "1901793920",
+      "name": "interpolationMode",
       "type": "uint32"
     },
     {
@@ -62,7 +62,7 @@
       "type": "Vector4"
     },
     {
-      "name": "2821549548",
+      "name": "mappingFrameRatio",
       "type": "uint32"
     },
     {
@@ -70,7 +70,7 @@
       "type": "uint32"
     },
     {
-      "name": "2955075554",
+      "name": "shapeDrag",
       "type": "bool"
     },
     {
@@ -82,11 +82,11 @@
       "type": "bool"
     },
     {
-      "name": "3634496237",
+      "name": "textureMapping",
       "type": "uint32"
     },
     {
-      "name": "2649361627",
+      "name": "trailTailNum",
       "type": "uint32"
     }
   ],
