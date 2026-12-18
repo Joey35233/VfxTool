@@ -2,7 +2,7 @@
   "name": "FxInfinityLifeNode",
   "properties": [
     {
-      "name": "1556802380",
+      "name": "endParticleLifeType",
       "type": "uint32"
     }
   ],

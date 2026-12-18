@@ -1,0 +1,69 @@
+{
+  "name": "FxVelocityVerletVectorNode",
+  "properties": [
+    {
+      "name": "airFriction",
+      "type": "float"
+    },
+    {
+      "name": "collisionType",
+      "type": "uint32"
+    },
+    {
+      "name": "enablePolygonCache",
+      "type": "bool"
+    },
+    {
+      "name": "freeFrames",
+      "type": "uint32"
+    },
+    {
+      "name": "numBounce",
+      "type": "uint32"
+    },
+    {
+      "name": "polygonCacheOffset",
+      "type": "Vector4"
+    },
+    {
+      "name": "polygonCacheRadius",
+      "type": "float"
+    },
+    {
+      "name": "restitution",
+      "type": "float"
+    },
+    {
+      "name": "sleepType",
+      "type": "uint32"
+    },
+    {
+      "name": "sleepVelocity",
+      "type": "float"
+    }
+  ],
+  "inputPorts": [
+    {
+      "index": 0,
+      "name": "input0",
+      "type": "Vector"
+    },
+    {
+      "index": 1,
+      "name": "input1",
+      "type": "Vector"
+    },
+    {
+      "index": 2,
+      "name": "input2",
+      "type": "Vector"
+    }
+  ],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Vector"
+    }
+  ]
+}

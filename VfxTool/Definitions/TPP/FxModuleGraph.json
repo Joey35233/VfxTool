@@ -10,7 +10,7 @@
       "type": "Vector4"
     },
     {
-      "name": "boundingBoxOffsetSize",
+      "name": "boundingBoxSize",
       "type": "Vector4"
     },
     {

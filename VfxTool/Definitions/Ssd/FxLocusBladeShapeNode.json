@@ -1,0 +1,82 @@
+{
+  "name": "FxLocusBladeShapeNode",
+  "properties": [
+    {
+      "name": "autoBoundingBoxMargin",
+      "type": "Vector4"
+    },
+    {
+      "name": "boundingBoxType",
+      "type": "uint32"
+    },
+    {
+      "name": "color",
+      "type": "Vector4"
+    },
+    {
+      "name": "distortion",
+      "type": "float"
+    },
+    {
+      "name": "enable",
+      "type": "bool"
+    },
+    {
+      "name": "localSpace",
+      "type": "bool"
+    },
+    {
+      "name": "manualBoundingBoxOffset",
+      "type": "Vector4"
+    },
+    {
+      "name": "manualBoundingBoxSize",
+      "type": "Vector4"
+    },
+    {
+      "name": "moduleName",
+      "type": "string"
+    },
+    {
+      "name": "numSimulatedMaxParticle",
+      "type": "uint32"
+    },
+    {
+      "name": "swelling",
+      "type": "float"
+    },
+    {
+      "name": "trailLength",
+      "type": "float"
+    }
+  ],
+  "inputPorts": [
+    {
+      "index": 0,
+      "name": "emit",
+      "type": "Emit"
+    },
+    {
+      "index": 1,
+      "name": "life",
+      "type": "Life"
+    },
+    {
+      "index": 2,
+      "name": "beginPosition",
+      "type": "Vector"
+    },
+    {
+      "index": 3,
+      "name": "endPosition",
+      "type": "Vector"
+    }
+  ],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Shape"
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "name": "FxSpotLightShapeNode",
+  "properties": [
+    {
+      "name": "attenuationExponent",
+      "type": "float"
+    },
+    {
+      "name": "autoBoundingBoxMargin",
+      "type": "Vector4"
+    },
+    {
+      "name": "boundingBoxType",
+      "type": "uint32"
+    },
+    {
+      "name": "castShadow",
+      "type": "bool"
+    },
+    {
+      "name": "dimmer",
+      "type": "float"
+    },
+    {
+      "name": "enable",
+      "type": "bool"
+    },
+    {
+      "name": "enableIrradiantionPoint",
+      "type": "bool"
+    },
+    {
+      "name": "enableLightArea",
+      "type": "bool"
+    },
+    {
+      "name": "hasSpecular",
+      "type": "bool"
+    },
+    {
+      "name": "innerRange",
+      "type": "float"
+    },
+    {
+      "name": "irradiantionOffset",
+      "type": "float"
+    },
+    {
+      "name": "lightAreaRotQuat",
+      "type": "Vector4"
+    },
+    {
+      "name": "lightAreaScale",
+      "type": "Vector4"
+    },
+    {
+      "name": "lightAreaTranslation",
+      "type": "Vector4"
+    },
+    {
+      "name": "localSpace",
+      "type": "bool"
+    },
+    {
+      "name": "lodFadeType",
+      "type": "uint32"
+    },
+    {
+      "name": "lodFarSize",
+      "type": "float"
+    },
+    {
+      "name": "lodNearSize",
+      "type": "float"
+    },
+    {
+      "name": "lodRadiusLevel",
+      "type": "uint32"
+    },
+    {
+      "name": "lodShadowDrawRate",
+      "type": "float"
+    },
+    {
+      "name": "manualBoundingBoxOffset",
+      "type": "Vector4"
+    },
+    {
+      "name": "manualBoundingBoxSize",
+      "type": "Vector4"
+    },
+    {
+      "name": "numSimulatedMaxParticle",
+      "type": "uint32"
+    },
+    {
+      "name": "outerRange",
+      "type": "float"
+    },
+    {
+      "name": "projectionMaskTextureFile",
+      "type": "string"
+    },
+    {
+      "name": "receiveName",
+      "type": "string"
+    },
+    {
+      "name": "shadowAttenuationExponent",
+      "type": "float"
+    },
+    {
+      "name": "shadowBias",
+      "type": "float"
+    },
+    {
+      "name": "shadowPenumbraAngleScale",
+      "type": "float"
+    },
+    {
+      "name": "shadowUmbraAngleScale",
+      "type": "float"
+    },
+    {
+      "name": "viewBias",
+      "type": "float"
+    }
+  ],
+  "inputPorts": [
+    {
+      "index": 0,
+      "name": "input0",
+      "type": "Emit"
+    },
+    {
+      "index": 1,
+      "name": "input1",
+      "type": "Life"
+    },
+    {
+      "index": 2,
+      "name": "input2",
+      "type": "Vector"
+    },
+    {
+      "index": 3,
+      "name": "input3",
+      "type": "Vector"
+    },
+    {
+      "index": 4,
+      "name": "input4",
+      "type": "Vector"
+    },
+    {
+      "index": 5,
+      "name": "input5",
+      "type": "Vector"
+    }
+  ],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Shape"
+    }
+  ]
+}

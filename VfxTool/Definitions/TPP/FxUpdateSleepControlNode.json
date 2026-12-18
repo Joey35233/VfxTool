@@ -10,19 +10,19 @@
       "type": "bool"
     },
     {
-      "name": "50606869",
+      "name": "lodAreaLevelThreshold",
       "type": "float"
     },
     {
-      "name": "3724899095",
+      "name": "lodAreaRadiusSize",
       "type": "float"
     },
     {
-      "name": "3727536624",
+      "name": "sleepType",
       "type": "uint32"
     },
     {
-      "name": "4137342907",
+      "name": "syncVisible",
       "type": "bool"
     }
   ],

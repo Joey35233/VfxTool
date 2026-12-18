@@ -22,7 +22,7 @@
       "type": "bool"
     },
     {
-      "name": "1135931982",
+      "name": "ignoreCallScaling",
       "type": "bool"
     },
     {
@@ -42,11 +42,11 @@
       "type": "uint32"
     },
     {
-      "name": "2486767025",
+      "name": "ritchParticle",
       "type": "bool"
     },
     {
-      "name": "3842067483",
+      "name": "rotationByParticleDirection",
       "type": "bool"
     },
     {

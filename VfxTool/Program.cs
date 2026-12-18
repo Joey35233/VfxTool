@@ -15,6 +15,7 @@ namespace VfxTool
     {
         private const string NodeDefinitionsPath = "/Definitions/";
         private const string TppDefinitionsPath = "TPP/";
+        private const string SsdDefinitionsPath = "Ssd/";
         private const string GzDefinitionsPath = "GZ/";
 
         public static bool IsVerbose;
@@ -26,14 +27,64 @@ namespace VfxTool
         private const string PathHashDump = "vfx_path_hashdump.txt";
         private const string StrHashDump = "vfx_string_hashdump.txt";
 
+        private const string argTitle = "-title";
         private const string argVerbose = "-verbose";
         private const string argBigEndian = "-be";
 
         private static void Main(string[] args)
         {
+            var paths = new List<string>();
+            string title = null;
+            for (var i = 0; i < args.Length; i++)
+            {
+                switch (args[i].ToLowerInvariant())
+                {
+                    case argTitle:
+                        if (title != null || ++i == args.Length)
+                        {
+                            Console.Error.WriteLine("Specify -title once with GZ, TPP or SSD.");
+                            Environment.ExitCode = 1;
+                            return;
+                        }
+                        title = args[i].ToUpperInvariant();
+                        break;
+                    case argVerbose:
+                        IsVerbose = true;
+                        break;
+                    case argBigEndian:
+                        isBigEndian = true;
+                        break;
+                    default:
+                        paths.Add(args[i]);
+                        break;
+                }
+            }
+
             var directory = Path.GetDirectoryName(Assembly.GetExecutingAssembly().Location);
-            var tppDefinitions = ReadDefinitions(directory + NodeDefinitionsPath + TppDefinitionsPath);
-            var gzDefinitions = ReadDefinitions(directory + NodeDefinitionsPath + GzDefinitionsPath);
+            var definitionsRoot = directory + NodeDefinitionsPath;
+            IDictionary<ulong, FxVfxNodeDefinition> selected = null;
+            switch (title)
+            {
+                case null:
+                    break;
+                case "GZ":
+                    selected = ReadDefinitions(definitionsRoot + GzDefinitionsPath);
+                    break;
+                case "TPP":
+                    selected = ReadDefinitions(definitionsRoot + TppDefinitionsPath);
+                    break;
+                case "SSD":
+                    selected = ReadDefinitions(definitionsRoot + SsdDefinitionsPath);
+                    break;
+                default:
+                    Console.Error.WriteLine($"Unknown title '{title}'. Use GZ, TPP or SSD.");
+                    Environment.ExitCode = 1;
+                    return;
+            }
+
+            // The title selects the definitions. The file version still controls the binary format.
+            var tppDefinitions = selected ?? ReadDefinitions(definitionsRoot + TppDefinitionsPath);
+            var gzDefinitions = selected ?? ReadDefinitions(definitionsRoot + GzDefinitionsPath);
             var shouldKeepWindowOpen = false;
 
             var pathDictionary = GetLookupTable(GetStringLiterals(directory + '\\' + PathDictionaryName), true);
@@ -42,21 +93,7 @@ namespace VfxTool
             var pathHashes = new List<ulong>();
             var strHashes = new List<ulong>();
             
-            foreach (var arg in args)
-            {
-                if (arg.ToLower() == argVerbose)
-                {
-                    IsVerbose = true;
-                    break;
-                }
-                else if (arg.ToLower() == argBigEndian)
-                {
-                    isBigEndian = true;
-                    break;
-                }
-            }
-
-            foreach (var path in args)
+            foreach (var path in paths)
             {
                 if (!File.Exists(path))
                 {

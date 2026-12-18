@@ -2,7 +2,7 @@
   "name": "FxKeyframeVectorNode",
   "properties": [
     {
-      "name": "638911140",
+      "name": "keyframeMethod",
       "type": "uint32"
     },
     {
@@ -22,7 +22,7 @@
       "type": "uint32"
     },
     {
-      "name": "2481328801",
+      "name": "operatorMethod",
       "type": "uint32"
     },
     {

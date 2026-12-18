@@ -1,0 +1,36 @@
+{
+  "name": "WindFxWindFlowVectorNode",
+  "properties": [
+    {
+      "name": "airResistanceRate",
+      "type": "float"
+    },
+    {
+      "name": "curveFactor",
+      "type": "float"
+    },
+    {
+      "name": "ignoreTurbulence",
+      "type": "bool"
+    }
+  ],
+  "inputPorts": [
+    {
+      "index": 0,
+      "name": "initialVelocity",
+      "type": "Vector"
+    },
+    {
+      "index": 1,
+      "name": "initialPosition",
+      "type": "Vector"
+    }
+  ],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Vector"
+    }
+  ]
+}

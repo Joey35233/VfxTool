@@ -1,0 +1,23 @@
+{
+  "name": "FxTimeCurveVectorNode",
+  "properties": [
+    {
+      "name": "1954725936",
+      "type": "uint32"
+    }
+  ],
+  "inputPorts": [
+    {
+      "index": 0,
+      "name": "input",
+      "type": "Vector"
+    }
+  ],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Vector"
+    }
+  ]
+}

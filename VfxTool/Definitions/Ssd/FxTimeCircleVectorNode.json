@@ -1,0 +1,17 @@
+{
+  "name": "FxTimeCircleVectorNode",
+  "properties": [
+    {
+      "name": "circleCycle",
+      "type": "float"
+    }
+  ],
+  "inputPorts": [],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Vector"
+    }
+  ]
+}

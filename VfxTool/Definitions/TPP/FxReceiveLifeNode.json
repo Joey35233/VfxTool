@@ -2,11 +2,11 @@
   "name": "FxReceiveLifeNode",
   "properties": [
     {
-      "name": "2554849480",
+      "name": "defaultBaseLifeFrame",
       "type": "uint32"
     },
     {
-      "name": "3333938272",
+      "name": "defaultRandomFrameRange",
       "type": "uint32"
     },
     {

@@ -1,0 +1,49 @@
+{
+  "name": "TppFireLightProgramEffect2Node",
+  "properties": [
+    {
+      "name": "attenuation",
+      "type": "float"
+    },
+    {
+      "name": "1339326708",
+      "type": "uint32"
+    },
+    {
+      "name": "distortionTexture",
+      "type": "uint32"
+    },
+    {
+      "name": "duration",
+      "type": "float"
+    },
+    {
+      "name": "enable",
+      "type": "bool"
+    },
+    {
+      "name": "life",
+      "type": "float"
+    },
+    {
+      "name": "offsetPos",
+      "type": "Vector4"
+    },
+    {
+      "name": "radius",
+      "type": "float"
+    },
+    {
+      "name": "transitionVelocity",
+      "type": "float"
+    }
+  ],
+  "inputPorts": [],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "ProgramEffect"
+    }
+  ]
+}

@@ -2,15 +2,15 @@
   "name": "FxAddPoolVectorNode",
   "properties": [
     {
-      "name": "3709078247",
+      "name": "lengthClampMax",
       "type": "float"
     },
     {
-      "name": "3616630591",
+      "name": "lengthClampMaxAlphaOut",
       "type": "float"
     },
     {
-      "name": "1405690791",
+      "name": "lengthClampMin",
       "type": "float"
     },
     {
@@ -18,7 +18,7 @@
       "type": "uint32"
     },
     {
-      "name": "634736624",
+      "name": "vectorName",
       "type": "string"
     }
   ],

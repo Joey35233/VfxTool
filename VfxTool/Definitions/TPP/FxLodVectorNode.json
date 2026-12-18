@@ -2,23 +2,23 @@
   "name": "FxLodVectorNode",
   "properties": [
     {
-      "name": "3724899095",
+      "name": "lodAreaRadiusSize",
       "type": "float"
     },
     {
-      "name": "693652256",
+      "name": "lodFarOutValue",
       "type": "float"
     },
     {
-      "name": "2424085996",
+      "name": "lodLevelFar",
       "type": "float"
     },
     {
-      "name": "275696967",
+      "name": "lodLevelNear",
       "type": "float"
     },
     {
-      "name": "17738138",
+      "name": "lodNearOutValue",
       "type": "float"
     }
   ],

@@ -1,0 +1,97 @@
+{
+  "name": "TppLiquidMaterialNode",
+  "properties": [
+    {
+      "name": "addAlbedoColor",
+      "type": "Vector4"
+    },
+    {
+      "name": "addColorBlendOffset",
+      "type": "float"
+    },
+    {
+      "name": "addColorBlendRate",
+      "type": "float"
+    },
+    {
+      "name": "alphaOffset",
+      "type": "float"
+    },
+    {
+      "name": "alphaScale",
+      "type": "float"
+    },
+    {
+      "name": "diffuseMax",
+      "type": "float"
+    },
+    {
+      "name": "diffuseMin",
+      "type": "float"
+    },
+    {
+      "name": "distortionBlendOffset",
+      "type": "float"
+    },
+    {
+      "name": "distortionBlendRate",
+      "type": "float"
+    },
+    {
+      "name": "distortionRate",
+      "type": "float"
+    },
+    {
+      "name": "opaque",
+      "type": "bool"
+    },
+    {
+      "name": "shadowed",
+      "type": "bool"
+    },
+    {
+      "name": "softBlend",
+      "type": "bool"
+    },
+    {
+      "name": "softBlendFactor",
+      "type": "float"
+    },
+    {
+      "name": "speculerPower",
+      "type": "float"
+    },
+    {
+      "name": "speculerSharpness",
+      "type": "float"
+    },
+    {
+      "name": "textureAnimeBlendHeight",
+      "type": "uint32"
+    },
+    {
+      "name": "textureAnimeBlendTime",
+      "type": "float"
+    },
+    {
+      "name": "textureAnimeBlendWidth",
+      "type": "uint32"
+    },
+    {
+      "name": "textureAnimeRandomStart",
+      "type": "bool"
+    },
+    {
+      "name": "textureFile",
+      "type": "string"
+    }
+  ],
+  "inputPorts": [],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Material"
+    }
+  ]
+}

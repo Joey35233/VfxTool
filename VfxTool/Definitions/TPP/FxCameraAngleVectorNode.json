@@ -2,7 +2,7 @@
   "name": "FxCameraAngleVectorNode",
   "properties": [
     {
-      "name": "1349453340",
+      "name": "calcMode",
       "type": "uint32"
     },
     {

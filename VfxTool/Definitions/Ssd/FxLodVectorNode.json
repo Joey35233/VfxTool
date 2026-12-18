@@ -1,0 +1,33 @@
+{
+  "name": "FxLodVectorNode",
+  "properties": [
+    {
+      "name": "lodAreaRadiusSize",
+      "type": "float"
+    },
+    {
+      "name": "lodFarOutValue",
+      "type": "float"
+    },
+    {
+      "name": "lodLevelFar",
+      "type": "float"
+    },
+    {
+      "name": "lodLevelNear",
+      "type": "float"
+    },
+    {
+      "name": "lodNearOutValue",
+      "type": "float"
+    }
+  ],
+  "inputPorts": [],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Vector"
+    }
+  ]
+}

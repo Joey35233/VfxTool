@@ -1,0 +1,31 @@
+{
+  "name": "FxGameTimeInterpolateVectorNode",
+  "properties": [
+    {
+      "name": "maskTimeRate",
+      "type": "float"
+    },
+    {
+      "name": "outputTimeRate",
+      "type": "float"
+    },
+    {
+      "name": "reverse",
+      "type": "bool"
+    }
+  ],
+  "inputPorts": [
+    {
+      "index": 0,
+      "name": "input",
+      "type": "Vector"
+    }
+  ],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Vector"
+    }
+  ]
+}

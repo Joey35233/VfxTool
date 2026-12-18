@@ -1,0 +1,57 @@
+{
+  "name": "FxUVAnimeIntervalVectorNode",
+  "properties": [
+    {
+      "name": "animationFrame",
+      "type": "float"
+    },
+    {
+      "name": "clamp",
+      "type": "bool"
+    },
+    {
+      "name": "divisionHeightGrid",
+      "type": "uint32"
+    },
+    {
+      "name": "divisionWidthGrid",
+      "type": "uint32"
+    },
+    {
+      "name": "flipU",
+      "type": "bool"
+    },
+    {
+      "name": "flipV",
+      "type": "bool"
+    },
+    {
+      "name": "randomFlipU",
+      "type": "bool"
+    },
+    {
+      "name": "randomFlipV",
+      "type": "bool"
+    },
+    {
+      "name": "randomGatherSeedValue",
+      "type": "uint32"
+    },
+    {
+      "name": "randomGatherType",
+      "type": "uint32"
+    },
+    {
+      "name": "randomStart",
+      "type": "bool"
+    }
+  ],
+  "inputPorts": [],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Vector"
+    }
+  ]
+}

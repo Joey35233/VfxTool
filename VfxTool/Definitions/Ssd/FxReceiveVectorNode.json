@@ -1,0 +1,59 @@
+{
+  "name": "FxReceiveVectorNode",
+  "properties": [
+    {
+      "name": "2491763085",
+      "type": "bool"
+    },
+    {
+      "name": "defaultVector",
+      "type": "Vector4"
+    },
+    {
+      "name": "force",
+      "type": "float"
+    },
+    {
+      "name": "global",
+      "type": "bool"
+    },
+    {
+      "name": "invertCameraCoordinate",
+      "type": "bool"
+    },
+    {
+      "name": "receiveMaskW",
+      "type": "bool"
+    },
+    {
+      "name": "receiveMaskX",
+      "type": "bool"
+    },
+    {
+      "name": "receiveMaskY",
+      "type": "bool"
+    },
+    {
+      "name": "receiveMaskZ",
+      "type": "bool"
+    },
+    {
+      "name": "receiveName",
+      "type": "string"
+    }
+  ],
+  "inputPorts": [
+    {
+      "index": 0,
+      "name": "input",
+      "type": "Vector"
+    }
+  ],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Vector"
+    }
+  ]
+}

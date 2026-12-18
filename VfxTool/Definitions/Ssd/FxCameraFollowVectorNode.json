@@ -1,0 +1,31 @@
+{
+  "name": "FxCameraFollowVectorNode",
+  "properties": [
+    {
+      "name": "cameraOffsetPos",
+      "type": "Vector4"
+    },
+    {
+      "name": "enableRotateFollow",
+      "type": "bool"
+    },
+    {
+      "name": "2224897548",
+      "type": "bool"
+    }
+  ],
+  "inputPorts": [
+    {
+      "index": 0,
+      "name": "input",
+      "type": "Vector"
+    }
+  ],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Vector"
+    }
+  ]
+}

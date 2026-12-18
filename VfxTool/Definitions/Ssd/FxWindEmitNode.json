@@ -1,0 +1,43 @@
+{
+  "name": "FxWindEmitNode",
+  "properties": [
+    {
+      "name": "emitType",
+      "type": "uint32"
+    },
+    {
+      "name": "rangeWindEmitScale",
+      "type": "float"
+    },
+    {
+      "name": "rangeWindSpeedMax",
+      "type": "float"
+    },
+    {
+      "name": "rangeWindSpeedMin",
+      "type": "float"
+    },
+    {
+      "name": "sensitivity",
+      "type": "float"
+    },
+    {
+      "name": "windSpeedLimit",
+      "type": "float"
+    }
+  ],
+  "inputPorts": [
+    {
+      "index": 0,
+      "name": "input",
+      "type": "Emit"
+    }
+  ],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Emit"
+    }
+  ]
+}

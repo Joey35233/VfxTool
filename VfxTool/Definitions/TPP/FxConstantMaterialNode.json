@@ -14,19 +14,19 @@
       "type": "float"
     },
     {
-      "name": "480098159",
+      "name": "cameraNormalBackAlpha",
       "type": "float"
     },
     {
-      "name": "2410673177",
+      "name": "cameraNormalEdgeAlphaOffset",
       "type": "float"
     },
     {
-      "name": "2648852009",
+      "name": "cameraNormalExponentFactor",
       "type": "float"
     },
     {
-      "name": "373957993",
+      "name": "cameraNormalFrontAlpha",
       "type": "float"
     },
     {
@@ -42,19 +42,19 @@
       "type": "bool"
     },
     {
-      "name": "325373566",
+      "name": "scrollRotate1Base",
       "type": "float"
     },
     {
-      "name": "2897268155",
+      "name": "scrollRotate1Random",
       "type": "float"
     },
     {
-      "name": "1804078712",
+      "name": "scrollRotate2Base",
       "type": "float"
     },
     {
-      "name": "4053993707",
+      "name": "scrollRotate2Random",
       "type": "float"
     },
     {
@@ -74,7 +74,7 @@
       "type": "string"
     },
     {
-      "name": "4227848729",
+      "name": "scrollTurbulanceSpeed",
       "type": "float"
     },
     {

@@ -18,7 +18,7 @@
       "type": "float"
     },
     {
-      "name": "3197405952",
+      "name": "cubeTextureFile",
       "type": "string"
     },
     {
@@ -26,11 +26,11 @@
       "type": "float"
     },
     {
-      "name": "4138820675",
+      "name": "distortionSlide",
       "type": "float"
     },
     {
-      "name": "755338348",
+      "name": "normalTextureFile",
       "type": "string"
     },
     {
@@ -46,47 +46,47 @@
       "type": "bool"
     },
     {
-      "name": "2061120325",
+      "name": "reflectionFresnelBias",
       "type": "float"
     },
     {
-      "name": "2596156932",
+      "name": "reflectionFresnelDirectionalLightMaxExposure",
       "type": "float"
     },
     {
-      "name": "3862900584",
+      "name": "reflectionFresnelDirectionalLightMaxScale",
       "type": "float"
     },
     {
-      "name": "1139767064",
+      "name": "reflectionFresnelDirectionalLightMinExposure",
       "type": "float"
     },
     {
-      "name": "3730939523",
+      "name": "reflectionFresnelDirectionalLightMinScale",
       "type": "float"
     },
     {
-      "name": "4291145388",
+      "name": "reflectionFresnelPower",
       "type": "float"
     },
     {
-      "name": "3528319072",
+      "name": "reflectionFresnelScaleBase",
       "type": "float"
     },
     {
-      "name": "4159649592",
+      "name": "reflectionFresnelScaleMaxExposure",
       "type": "float"
     },
     {
-      "name": "1745947496",
+      "name": "reflectionFresnelScaleMaxScale",
       "type": "float"
     },
     {
-      "name": "1122693216",
+      "name": "reflectionFresnelScaleMinExposure",
       "type": "float"
     },
     {
-      "name": "2227436802",
+      "name": "reflectionFresnelScaleMinScale",
       "type": "float"
     },
     {

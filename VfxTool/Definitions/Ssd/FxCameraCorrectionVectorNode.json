@@ -1,0 +1,55 @@
+{
+  "name": "FxCameraCorrectionVectorNode",
+  "properties": [
+    {
+      "name": "attenuationTimeScale",
+      "type": "float"
+    },
+    {
+      "name": "correctionType",
+      "type": "uint32"
+    },
+    {
+      "name": "positionOffsetLength",
+      "type": "float"
+    },
+    {
+      "name": "rotateDirectionAxisEnablePriorityCut",
+      "type": "bool"
+    },
+    {
+      "name": "rotateDirectionAxisScaleLookUp",
+      "type": "float"
+    },
+    {
+      "name": "rotateDirectionAxisScaleSideTurned",
+      "type": "float"
+    },
+    {
+      "name": "rotateDirectionMoveScaleSideMax",
+      "type": "float"
+    },
+    {
+      "name": "rotateDirectionMoveScaleZMax",
+      "type": "float"
+    },
+    {
+      "name": "rotateDirectionScaleBase",
+      "type": "float"
+    }
+  ],
+  "inputPorts": [
+    {
+      "index": 0,
+      "name": "input",
+      "type": "Vector"
+    }
+  ],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Vector"
+    }
+  ]
+}

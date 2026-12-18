@@ -1,0 +1,145 @@
+{
+  "name": "TppLiquidMaterial2Node",
+  "properties": [
+    {
+      "name": "ambientRate",
+      "type": "float"
+    },
+    {
+      "name": "cameraFadeInFar",
+      "type": "float"
+    },
+    {
+      "name": "cameraFadeInNear",
+      "type": "float"
+    },
+    {
+      "name": "cameraZOffset",
+      "type": "float"
+    },
+    {
+      "name": "cubeTextureFile",
+      "type": "string"
+    },
+    {
+      "name": "directionalLightRate",
+      "type": "float"
+    },
+    {
+      "name": "distortionSlide",
+      "type": "float"
+    },
+    {
+      "name": "normalTextureFile",
+      "type": "string"
+    },
+    {
+      "name": "opaque",
+      "type": "bool"
+    },
+    {
+      "name": "pointLightRate",
+      "type": "float"
+    },
+    {
+      "name": "receiveShadowMap",
+      "type": "bool"
+    },
+    {
+      "name": "reflectionFresnelBias",
+      "type": "float"
+    },
+    {
+      "name": "reflectionFresnelDirectionalLightMaxExposure",
+      "type": "float"
+    },
+    {
+      "name": "reflectionFresnelDirectionalLightMaxScale",
+      "type": "float"
+    },
+    {
+      "name": "reflectionFresnelDirectionalLightMinExposure",
+      "type": "float"
+    },
+    {
+      "name": "reflectionFresnelDirectionalLightMinScale",
+      "type": "float"
+    },
+    {
+      "name": "reflectionFresnelPower",
+      "type": "float"
+    },
+    {
+      "name": "reflectionFresnelScaleBase",
+      "type": "float"
+    },
+    {
+      "name": "reflectionFresnelScaleMaxExposure",
+      "type": "float"
+    },
+    {
+      "name": "reflectionFresnelScaleMaxScale",
+      "type": "float"
+    },
+    {
+      "name": "reflectionFresnelScaleMinExposure",
+      "type": "float"
+    },
+    {
+      "name": "reflectionFresnelScaleMinScale",
+      "type": "float"
+    },
+    {
+      "name": "roughness",
+      "type": "float"
+    },
+    {
+      "name": "shaderType",
+      "type": "uint32"
+    },
+    {
+      "name": "softBlend",
+      "type": "bool"
+    },
+    {
+      "name": "softBlendFactor",
+      "type": "float"
+    },
+    {
+      "name": "textureAnimeBlendFrame",
+      "type": "float"
+    },
+    {
+      "name": "textureAnimeBlendHeight",
+      "type": "uint32"
+    },
+    {
+      "name": "textureAnimeBlendWidth",
+      "type": "uint32"
+    },
+    {
+      "name": "textureAnimeClamp",
+      "type": "bool"
+    },
+    {
+      "name": "textureAnimeRandomStart",
+      "type": "bool"
+    },
+    {
+      "name": "textureFile",
+      "type": "string"
+    },
+    {
+      "name": "transparency",
+      "type": "float"
+    }
+  ],
+  "inputPorts": [],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Material"
+    }
+  ]
+}

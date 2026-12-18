@@ -6,19 +6,19 @@
       "type": "uint32"
     },
     {
-      "name": "2189661224",
+      "name": "luminousColor",
       "type": "Vector4"
     },
     {
-      "name": "521461604",
+      "name": "luminousColorDeflection",
       "type": "float"
     },
     {
-      "name": "4169950012",
+      "name": "luminousLumen",
       "type": "float"
     },
     {
-      "name": "641919330",
+      "name": "luminousTemperature",
       "type": "float"
     },
     {

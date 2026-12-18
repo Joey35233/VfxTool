@@ -1,0 +1,51 @@
+{
+  "name": "FxNumLodEmitNode",
+  "properties": [
+    {
+      "name": "inverse",
+      "type": "bool"
+    },
+    {
+      "name": "lodAreaFarSize",
+      "type": "float"
+    },
+    {
+      "name": "lodAreaNearSize",
+      "type": "float"
+    },
+    {
+      "name": "lodAreaRadiusSize",
+      "type": "float"
+    },
+    {
+      "name": "lodCutRate",
+      "type": "float"
+    },
+    {
+      "name": "lodDistance",
+      "type": "float"
+    },
+    {
+      "name": "lodPriorityLevel",
+      "type": "uint32"
+    },
+    {
+      "name": "lodType",
+      "type": "uint32"
+    }
+  ],
+  "inputPorts": [
+    {
+      "index": 0,
+      "name": "input",
+      "type": "Emit"
+    }
+  ],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Emit"
+    }
+  ]
+}

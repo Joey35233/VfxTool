@@ -26,7 +26,7 @@
       "type": "bool"
     },
     {
-      "name": "2960149574",
+      "name": "enableIrradiantionPoint",
       "type": "bool"
     },
     {
@@ -42,19 +42,19 @@
       "type": "float"
     },
     {
-      "name": "1653825599",
+      "name": "irradiantionOffset",
       "type": "float"
     },
     {
-      "name": "1933391744",
+      "name": "lightAreaRotQuat",
       "type": "Vector4"
     },
     {
-      "name": "1188090782",
+      "name": "lightAreaScale",
       "type": "Vector4"
     },
     {
-      "name": "3375078913",
+      "name": "lightAreaTranslation",
       "type": "Vector4"
     },
     {
@@ -78,7 +78,7 @@
       "type": "uint32"
     },
     {
-      "name": "1682364888",
+      "name": "lodShadowDrawRate",
       "type": "float"
     },
     {
@@ -98,7 +98,7 @@
       "type": "float"
     },
     {
-      "name": "2692423206",
+      "name": "projectionMaskTextureFile",
       "type": "string"
     },
     {
@@ -114,11 +114,11 @@
       "type": "float"
     },
     {
-      "name": "3182477209",
+      "name": "shadowPenumbraAngleScale",
       "type": "float"
     },
     {
-      "name": "3753526741",
+      "name": "shadowUmbraAngleScale",
       "type": "float"
     },
     {

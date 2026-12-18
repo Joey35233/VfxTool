@@ -18,7 +18,7 @@
       "type": "bool"
     },
     {
-      "name": "3856444664",
+      "name": "interpolateDetail",
       "type": "uint32"
     },
     {
@@ -46,35 +46,35 @@
       "type": "float"
     },
     {
-      "name": "371036329",
+      "name": "tailAlphaZero",
       "type": "bool"
     },
     {
-      "name": "1498389299",
+      "name": "uMappingOffset",
       "type": "float"
     },
     {
-      "name": "3086193025",
+      "name": "uMappingScale",
       "type": "float"
     },
     {
-      "name": "1487453756",
+      "name": "uScrollSpeedScale",
       "type": "float"
     },
     {
-      "name": "995460117",
+      "name": "vMappingIncrementRate",
       "type": "float"
     },
     {
-      "name": "1763473542",
+      "name": "vMappingOffset",
       "type": "float"
     },
     {
-      "name": "3333722075",
+      "name": "vMappingScale",
       "type": "float"
     },
     {
-      "name": "1819057689",
+      "name": "vScrollSpeedScale",
       "type": "float"
     }
   ],

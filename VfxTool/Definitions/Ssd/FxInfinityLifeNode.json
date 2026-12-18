@@ -1,0 +1,23 @@
+{
+  "name": "FxInfinityLifeNode",
+  "properties": [
+    {
+      "name": "endParticleLifeType",
+      "type": "uint32"
+    }
+  ],
+  "inputPorts": [
+    {
+      "index": 0,
+      "name": "input",
+      "type": "Life"
+    }
+  ],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Life"
+    }
+  ]
+}

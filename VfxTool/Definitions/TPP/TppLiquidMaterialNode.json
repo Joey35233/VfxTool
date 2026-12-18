@@ -2,15 +2,15 @@
   "name": "TppLiquidMaterialNode",
   "properties": [
     {
-      "name": "2496450008",
+      "name": "addAlbedoColor",
       "type": "Vector4"
     },
     {
-      "name": "3921605805",
+      "name": "addColorBlendOffset",
       "type": "float"
     },
     {
-      "name": "1378815363",
+      "name": "addColorBlendRate",
       "type": "float"
     },
     {
@@ -22,23 +22,23 @@
       "type": "float"
     },
     {
-      "name": "4100939775",
+      "name": "diffuseMax",
       "type": "float"
     },
     {
-      "name": "2107544923",
+      "name": "diffuseMin",
       "type": "float"
     },
     {
-      "name": "630832613",
+      "name": "distortionBlendOffset",
       "type": "float"
     },
     {
-      "name": "2596658434",
+      "name": "distortionBlendRate",
       "type": "float"
     },
     {
-      "name": "108422851",
+      "name": "distortionRate",
       "type": "float"
     },
     {

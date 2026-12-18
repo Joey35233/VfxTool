@@ -1,0 +1,69 @@
+{
+  "name": "TppLensFlareProgramEffectNode",
+  "properties": [
+    {
+      "name": "baseDistance",
+      "type": "float"
+    },
+    {
+      "name": "drawPriority",
+      "type": "uint32"
+    },
+    {
+      "name": "enable",
+      "type": "bool"
+    },
+    {
+      "name": "lensFlareDataSet",
+      "type": "PathCode64Ext"
+    },
+    {
+      "name": "lensFlareName",
+      "type": "string"
+    },
+    {
+      "name": "limitDistance",
+      "type": "float"
+    },
+    {
+      "name": "luminousTemperature",
+      "type": "float"
+    },
+    {
+      "name": "lux",
+      "type": "float"
+    },
+    {
+      "name": "numFlare",
+      "type": "uint32"
+    },
+    {
+      "name": "offsets",
+      "type": "Vector4"
+    },
+    {
+      "name": "receiveName",
+      "type": "string"
+    },
+    {
+      "name": "useLimitDistanceOfShapes",
+      "type": "bool"
+    },
+    {
+      "name": "visibleAngle",
+      "type": "float"
+    },
+    {
+      "name": "zCheckMargin",
+      "type": "float"
+    }
+  ],
+  "inputPorts": [],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "ProgramEffect"
+    }
+  ]
+}

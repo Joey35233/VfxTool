@@ -1,0 +1,33 @@
+{
+  "name": "FxUVMapVectorNode",
+  "properties": [
+    {
+      "name": "divisionHeightGrid",
+      "type": "uint32"
+    },
+    {
+      "name": "divisionWidthGrid",
+      "type": "uint32"
+    },
+    {
+      "name": "flipU",
+      "type": "bool"
+    },
+    {
+      "name": "flipV",
+      "type": "bool"
+    },
+    {
+      "name": "uvwh",
+      "type": "Vector4"
+    }
+  ],
+  "inputPorts": [],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Vector"
+    }
+  ]
+}

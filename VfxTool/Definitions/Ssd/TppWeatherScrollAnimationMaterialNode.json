@@ -1,0 +1,85 @@
+{
+  "name": "TppWeatherScrollAnimationMaterialNode",
+  "properties": [
+    {
+      "name": "blendType",
+      "type": "uint32"
+    },
+    {
+      "name": "cameraZOffset",
+      "type": "float"
+    },
+    {
+      "name": "luminance",
+      "type": "float"
+    },
+    {
+      "name": "scrollRotate1Base",
+      "type": "float"
+    },
+    {
+      "name": "scrollRotate1Random",
+      "type": "float"
+    },
+    {
+      "name": "scrollRotate2Base",
+      "type": "float"
+    },
+    {
+      "name": "scrollRotate2Random",
+      "type": "float"
+    },
+    {
+      "name": "scrollTexRepeatX",
+      "type": "float"
+    },
+    {
+      "name": "scrollTexRepeatY",
+      "type": "float"
+    },
+    {
+      "name": "scrollTexScrollSpeed",
+      "type": "float"
+    },
+    {
+      "name": "scrollTextureFile",
+      "type": "string"
+    },
+    {
+      "name": "scrollTurbulanceSpeed",
+      "type": "float"
+    },
+    {
+      "name": "shaderType",
+      "type": "uint32"
+    },
+    {
+      "name": "softBlendFactor",
+      "type": "float"
+    },
+    {
+      "name": "textureFile",
+      "type": "string"
+    },
+    {
+      "name": "textureRotateZAngle",
+      "type": "float"
+    },
+    {
+      "name": "textureUVHeight",
+      "type": "float"
+    },
+    {
+      "name": "textureUVWidth",
+      "type": "float"
+    }
+  ],
+  "inputPorts": [],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Material"
+    }
+  ]
+}

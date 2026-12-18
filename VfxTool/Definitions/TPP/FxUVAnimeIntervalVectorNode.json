@@ -2,7 +2,7 @@
   "name": "FxUVAnimeIntervalVectorNode",
   "properties": [
     {
-      "name": "3954139986",
+      "name": "animationFrame",
       "type": "float"
     },
     {

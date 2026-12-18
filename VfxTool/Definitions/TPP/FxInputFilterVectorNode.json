@@ -6,7 +6,7 @@
       "type": "uint32"
     },
     {
-      "name": "4157329362",
+      "name": "firstLoopOnly",
       "type": "bool"
     }
   ],

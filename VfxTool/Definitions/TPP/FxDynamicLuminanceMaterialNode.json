@@ -18,11 +18,11 @@
       "type": "float"
     },
     {
-      "name": "732496415",
+      "name": "enableLuminancePreset",
       "type": "bool"
     },
     {
-      "name": "2863484390",
+      "name": "luminancePresetName",
       "type": "string"
     },
     {

@@ -1,0 +1,65 @@
+{
+  "name": "TppRainMaterialNode",
+  "properties": [
+    {
+      "name": "addBlend",
+      "type": "bool"
+    },
+    {
+      "name": "ambientOffset",
+      "type": "Vector4"
+    },
+    {
+      "name": "applyThunder",
+      "type": "bool"
+    },
+    {
+      "name": "diffuseScale",
+      "type": "float"
+    },
+    {
+      "name": "diffuseTextureFile",
+      "type": "string"
+    },
+    {
+      "name": "newLightSearch",
+      "type": "bool"
+    },
+    {
+      "name": "newLightSearchBoundingSize",
+      "type": "Vector4"
+    },
+    {
+      "name": "newLightSearchOffset",
+      "type": "Vector4"
+    },
+    {
+      "name": "normalTextureFile",
+      "type": "string"
+    },
+    {
+      "name": "softBlend",
+      "type": "bool"
+    },
+    {
+      "name": "softBlendFactor",
+      "type": "float"
+    },
+    {
+      "name": "speculerPower",
+      "type": "float"
+    },
+    {
+      "name": "speculerSharpness",
+      "type": "float"
+    }
+  ],
+  "inputPorts": [],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Material"
+    }
+  ]
+}

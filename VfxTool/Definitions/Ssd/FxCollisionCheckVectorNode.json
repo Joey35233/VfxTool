@@ -1,0 +1,39 @@
+{
+  "name": "FxCollisionCheckVectorNode",
+  "properties": [
+    {
+      "name": "2616983441",
+      "type": "string"
+    },
+    {
+      "name": "outMode",
+      "type": "uint32"
+    },
+    {
+      "name": "positionVectorName",
+      "type": "string"
+    },
+    {
+      "name": "power",
+      "type": "float"
+    },
+    {
+      "name": "velocityVectorName",
+      "type": "string"
+    }
+  ],
+  "inputPorts": [
+    {
+      "index": 0,
+      "name": "input",
+      "type": "Vector"
+    }
+  ],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Vector"
+    }
+  ]
+}

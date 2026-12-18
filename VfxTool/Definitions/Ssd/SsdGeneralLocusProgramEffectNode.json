@@ -1,0 +1,61 @@
+{
+  "name": "SsdGeneralLocusProgramEffectNode",
+  "properties": [
+    {
+      "name": "addBlend",
+      "type": "bool"
+    },
+    {
+      "name": "color",
+      "type": "Vector4"
+    },
+    {
+      "name": "distortionRate",
+      "type": "float"
+    },
+    {
+      "name": "enable",
+      "type": "bool"
+    },
+    {
+      "name": "fadeoutTime",
+      "type": "float"
+    },
+    {
+      "name": "length",
+      "type": "float"
+    },
+    {
+      "name": "locusMainNum",
+      "type": "uint32"
+    },
+    {
+      "name": "locusMode",
+      "type": "uint32"
+    },
+    {
+      "name": "locusSubNum",
+      "type": "uint32"
+    },
+    {
+      "name": "maskTextureFile",
+      "type": "string"
+    },
+    {
+      "name": "offset",
+      "type": "Vector4"
+    },
+    {
+      "name": "2182469867",
+      "type": "bool"
+    }
+  ],
+  "inputPorts": [],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "ProgramEffect"
+    }
+  ]
+}

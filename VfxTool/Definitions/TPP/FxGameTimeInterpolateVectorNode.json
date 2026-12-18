@@ -2,11 +2,11 @@
   "name": "FxGameTimeInterpolateVectorNode",
   "properties": [
     {
-      "name": "1973130802",
+      "name": "maskTimeRate",
       "type": "float"
     },
     {
-      "name": "3391186724",
+      "name": "outputTimeRate",
       "type": "float"
     },
     {

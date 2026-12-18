@@ -1,0 +1,121 @@
+{
+  "name": "FxCameraCorrectionMaterialNode",
+  "properties": [
+    {
+      "name": "blendType",
+      "type": "uint32"
+    },
+    {
+      "name": "cameraAngleAlphaScale1",
+      "type": "float"
+    },
+    {
+      "name": "cameraAngleAlphaScale2",
+      "type": "float"
+    },
+    {
+      "name": "cameraAngleAlphaScale3",
+      "type": "float"
+    },
+    {
+      "name": "cameraAngleAlphaScale4",
+      "type": "float"
+    },
+    {
+      "name": "cameraAngleAlphaX1",
+      "type": "float"
+    },
+    {
+      "name": "cameraAngleAlphaX2",
+      "type": "float"
+    },
+    {
+      "name": "cameraAngleAlphaX3",
+      "type": "float"
+    },
+    {
+      "name": "cameraAngleAlphaX4",
+      "type": "float"
+    },
+    {
+      "name": "cameraAngleSizeScale1",
+      "type": "float"
+    },
+    {
+      "name": "cameraAngleSizeScale2",
+      "type": "float"
+    },
+    {
+      "name": "cameraAngleSizeScale3",
+      "type": "float"
+    },
+    {
+      "name": "cameraAngleSizeScale4",
+      "type": "float"
+    },
+    {
+      "name": "cameraAngleSizeX1",
+      "type": "float"
+    },
+    {
+      "name": "cameraAngleSizeX2",
+      "type": "float"
+    },
+    {
+      "name": "cameraAngleSizeX3",
+      "type": "float"
+    },
+    {
+      "name": "cameraAngleSizeX4",
+      "type": "float"
+    },
+    {
+      "name": "cameraNormalBackAlpha",
+      "type": "float"
+    },
+    {
+      "name": "cameraNormalEdgeAlphaOffset",
+      "type": "float"
+    },
+    {
+      "name": "cameraNormalExponentFactor",
+      "type": "float"
+    },
+    {
+      "name": "cameraNormalFrontAlpha",
+      "type": "float"
+    },
+    {
+      "name": "cameraZOffset",
+      "type": "float"
+    },
+    {
+      "name": "luminance",
+      "type": "float"
+    },
+    {
+      "name": "proceduralEmissionPower",
+      "type": "float"
+    },
+    {
+      "name": "shaderType",
+      "type": "uint32"
+    },
+    {
+      "name": "softBlendFactor",
+      "type": "float"
+    },
+    {
+      "name": "textureFile",
+      "type": "string"
+    }
+  ],
+  "inputPorts": [],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Material"
+    }
+  ]
+}

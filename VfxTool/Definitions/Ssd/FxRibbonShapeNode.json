@@ -1,0 +1,120 @@
+{
+  "name": "FxRibbonShapeNode",
+  "properties": [
+    {
+      "name": "autoBoundingBoxMargin",
+      "type": "Vector4"
+    },
+    {
+      "name": "boundingBoxType",
+      "type": "uint32"
+    },
+    {
+      "name": "enable",
+      "type": "bool"
+    },
+    {
+      "name": "913520402",
+      "type": "bool"
+    },
+    {
+      "name": "interpolateDetail",
+      "type": "uint32"
+    },
+    {
+      "name": "interpolateType",
+      "type": "uint32"
+    },
+    {
+      "name": "localSpace",
+      "type": "bool"
+    },
+    {
+      "name": "manualBoundingBoxOffset",
+      "type": "Vector4"
+    },
+    {
+      "name": "manualBoundingBoxSize",
+      "type": "Vector4"
+    },
+    {
+      "name": "numSimulatedMaxParticle",
+      "type": "uint32"
+    },
+    {
+      "name": "sortOffset",
+      "type": "float"
+    },
+    {
+      "name": "tailAlphaZero",
+      "type": "bool"
+    },
+    {
+      "name": "uMappingOffset",
+      "type": "float"
+    },
+    {
+      "name": "uMappingScale",
+      "type": "float"
+    },
+    {
+      "name": "uScrollSpeedScale",
+      "type": "float"
+    },
+    {
+      "name": "vMappingIncrementRate",
+      "type": "float"
+    },
+    {
+      "name": "vMappingOffset",
+      "type": "float"
+    },
+    {
+      "name": "vMappingScale",
+      "type": "float"
+    },
+    {
+      "name": "vScrollSpeedScale",
+      "type": "float"
+    }
+  ],
+  "inputPorts": [
+    {
+      "index": 0,
+      "name": "input0",
+      "type": "Emit"
+    },
+    {
+      "index": 1,
+      "name": "input1",
+      "type": "Life"
+    },
+    {
+      "index": 2,
+      "name": "input2",
+      "type": "Material"
+    },
+    {
+      "index": 3,
+      "name": "input3",
+      "type": "Vector"
+    },
+    {
+      "index": 4,
+      "name": "input4",
+      "type": "Vector"
+    },
+    {
+      "index": 5,
+      "name": "input5",
+      "type": "Vector"
+    }
+  ],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Shape"
+    }
+  ]
+}

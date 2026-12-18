@@ -6,7 +6,7 @@
       "type": "float"
     },
     {
-      "name": "2147942414",
+      "name": "maxDeltaLength",
       "type": "float"
     },
     {
@@ -14,11 +14,11 @@
       "type": "float"
     },
     {
-      "name": "1375233937",
+      "name": "yDownCorrect",
       "type": "bool"
     },
     {
-      "name": "3213849020",
+      "name": "yDownLength",
       "type": "float"
     }
   ],

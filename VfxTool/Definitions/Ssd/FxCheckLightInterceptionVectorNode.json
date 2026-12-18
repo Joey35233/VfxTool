@@ -1,0 +1,39 @@
+{
+  "name": "FxCheckLightInterceptionVectorNode",
+  "properties": [
+    {
+      "name": "debugDraw",
+      "type": "bool"
+    },
+    {
+      "name": "fadeFrame",
+      "type": "uint32"
+    },
+    {
+      "name": "lightSize",
+      "type": "float"
+    },
+    {
+      "name": "outputOnlyW",
+      "type": "bool"
+    },
+    {
+      "name": "rayNumber",
+      "type": "uint32"
+    }
+  ],
+  "inputPorts": [
+    {
+      "index": 0,
+      "name": "input",
+      "type": "Vector"
+    }
+  ],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Vector"
+    }
+  ]
+}

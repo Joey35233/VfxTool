@@ -18,23 +18,23 @@
       "type": "bool"
     },
     {
-      "name": "4199344803",
+      "name": "invertCameraCoordinate",
       "type": "bool"
     },
     {
-      "name": "40550591",
+      "name": "receiveMaskW",
       "type": "bool"
     },
     {
-      "name": "2651618402",
+      "name": "receiveMaskX",
       "type": "bool"
     },
     {
-      "name": "4086542560",
+      "name": "receiveMaskY",
       "type": "bool"
     },
     {
-      "name": "3764982529",
+      "name": "receiveMaskZ",
       "type": "bool"
     },
     {

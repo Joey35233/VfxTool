@@ -1,0 +1,53 @@
+{
+  "name": "FxOldVersionMaterialNode",
+  "properties": [
+    {
+      "name": "blendMode",
+      "type": "uint32"
+    },
+    {
+      "name": "luminousColor",
+      "type": "Vector4"
+    },
+    {
+      "name": "luminousColorDeflection",
+      "type": "float"
+    },
+    {
+      "name": "luminousLumen",
+      "type": "float"
+    },
+    {
+      "name": "luminousTemperature",
+      "type": "float"
+    },
+    {
+      "name": "materialParameters",
+      "type": "Vector4"
+    },
+    {
+      "name": "shaderType",
+      "type": "uint32"
+    },
+    {
+      "name": "softBlend",
+      "type": "bool"
+    },
+    {
+      "name": "softBlendFactor",
+      "type": "float"
+    },
+    {
+      "name": "textureFile",
+      "type": "string"
+    }
+  ],
+  "inputPorts": [],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Material"
+    }
+  ]
+}

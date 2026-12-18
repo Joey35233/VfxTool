@@ -1,0 +1,33 @@
+{
+  "name": "FxAddPoolVectorNode",
+  "properties": [
+    {
+      "name": "lengthClampMax",
+      "type": "float"
+    },
+    {
+      "name": "lengthClampMaxAlphaOut",
+      "type": "float"
+    },
+    {
+      "name": "lengthClampMin",
+      "type": "float"
+    },
+    {
+      "name": "outputType",
+      "type": "uint32"
+    },
+    {
+      "name": "vectorName",
+      "type": "string"
+    }
+  ],
+  "inputPorts": [],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Vector"
+    }
+  ]
+}

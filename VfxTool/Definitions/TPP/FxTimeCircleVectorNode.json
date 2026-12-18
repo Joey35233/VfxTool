@@ -2,7 +2,7 @@
   "name": "FxTimeCircleVectorNode",
   "properties": [
     {
-      "name": "3013463884",
+      "name": "circleCycle",
       "type": "float"
     }
   ],

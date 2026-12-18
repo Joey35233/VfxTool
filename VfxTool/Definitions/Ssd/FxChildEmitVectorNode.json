@@ -1,0 +1,35 @@
+{
+  "name": "FxChildEmitVectorNode",
+  "properties": [
+    {
+      "name": "childEffectName",
+      "type": "string"
+    },
+    {
+      "name": "createParticleTimeRate",
+      "type": "float"
+    },
+    {
+      "name": "positionVectorName",
+      "type": "string"
+    },
+    {
+      "name": "velocityVectorName",
+      "type": "string"
+    }
+  ],
+  "inputPorts": [
+    {
+      "index": 0,
+      "name": "input",
+      "type": "Vector"
+    }
+  ],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Vector"
+    }
+  ]
+}

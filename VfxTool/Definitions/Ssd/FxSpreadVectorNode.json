@@ -1,0 +1,63 @@
+{
+  "name": "FxSpreadVectorNode",
+  "properties": [
+    {
+      "name": "elevation",
+      "type": "float"
+    },
+    {
+      "name": "force",
+      "type": "float"
+    },
+    {
+      "name": "forceRandomRange",
+      "type": "float"
+    },
+    {
+      "name": "forceType",
+      "type": "uint32"
+    },
+    {
+      "name": "global",
+      "type": "bool"
+    },
+    {
+      "name": "outerIsUniformInterval",
+      "type": "bool"
+    },
+    {
+      "name": "outerRangeOnly",
+      "type": "bool"
+    },
+    {
+      "name": "randomGatherSeedValue",
+      "type": "uint32"
+    },
+    {
+      "name": "randomGatherType",
+      "type": "uint32"
+    },
+    {
+      "name": "rangeAngle",
+      "type": "float"
+    },
+    {
+      "name": "spreadRot",
+      "type": "Vector4"
+    }
+  ],
+  "inputPorts": [
+    {
+      "index": 0,
+      "name": "input",
+      "type": "Vector"
+    }
+  ],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Vector"
+    }
+  ]
+}

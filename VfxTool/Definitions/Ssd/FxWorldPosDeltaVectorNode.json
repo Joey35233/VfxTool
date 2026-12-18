@@ -1,0 +1,33 @@
+{
+  "name": "FxWorldPosDeltaVectorNode",
+  "properties": [
+    {
+      "name": "delayTime",
+      "type": "float"
+    },
+    {
+      "name": "maxDeltaLength",
+      "type": "float"
+    },
+    {
+      "name": "scale",
+      "type": "float"
+    },
+    {
+      "name": "yDownCorrect",
+      "type": "bool"
+    },
+    {
+      "name": "yDownLength",
+      "type": "float"
+    }
+  ],
+  "inputPorts": [],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Vector"
+    }
+  ]
+}

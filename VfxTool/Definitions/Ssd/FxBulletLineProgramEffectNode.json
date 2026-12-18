@@ -1,0 +1,289 @@
+{
+  "name": "FxBulletLineProgramEffectNode",
+  "properties": [
+    {
+      "name": "airResistanceRate",
+      "type": "float"
+    },
+    {
+      "name": "alphaAnimationTime0",
+      "type": "float"
+    },
+    {
+      "name": "alphaAnimationTime1",
+      "type": "float"
+    },
+    {
+      "name": "alphaAnimationTime2",
+      "type": "float"
+    },
+    {
+      "name": "alphaAnimationTime3",
+      "type": "float"
+    },
+    {
+      "name": "alphaAnimationValue0",
+      "type": "float"
+    },
+    {
+      "name": "alphaAnimationValue1",
+      "type": "float"
+    },
+    {
+      "name": "alphaAnimationValue2",
+      "type": "float"
+    },
+    {
+      "name": "alphaAnimationValue3",
+      "type": "float"
+    },
+    {
+      "name": "744680298",
+      "type": "float"
+    },
+    {
+      "name": "alphaRandomRange",
+      "type": "float"
+    },
+    {
+      "name": "baseColor",
+      "type": "Vector4"
+    },
+    {
+      "name": "blendType",
+      "type": "uint32"
+    },
+    {
+      "name": "cameraFadeInFar",
+      "type": "float"
+    },
+    {
+      "name": "cameraFadeInNear",
+      "type": "float"
+    },
+    {
+      "name": "cameraFadeOutFar",
+      "type": "float"
+    },
+    {
+      "name": "cameraFadeOutNear",
+      "type": "float"
+    },
+    {
+      "name": "distortionLength",
+      "type": "float"
+    },
+    {
+      "name": "distortionMaxPixel",
+      "type": "float"
+    },
+    {
+      "name": "enable",
+      "type": "bool"
+    },
+    {
+      "name": "4008090826",
+      "type": "bool"
+    },
+    {
+      "name": "3191592478",
+      "type": "bool"
+    },
+    {
+      "name": "enableTailShrinkAnimation",
+      "type": "bool"
+    },
+    {
+      "name": "960764544",
+      "type": "bool"
+    },
+    {
+      "name": "1630352762",
+      "type": "uint32"
+    },
+    {
+      "name": "lifeFrame",
+      "type": "uint32"
+    },
+    {
+      "name": "lineDetail",
+      "type": "uint32"
+    },
+    {
+      "name": "1609540722",
+      "type": "uint32"
+    },
+    {
+      "name": "983221902",
+      "type": "float"
+    },
+    {
+      "name": "808249807",
+      "type": "bool"
+    },
+    {
+      "name": "lineOrbitType",
+      "type": "uint32"
+    },
+    {
+      "name": "lineType",
+      "type": "uint32"
+    },
+    {
+      "name": "lineUVWH",
+      "type": "Vector4"
+    },
+    {
+      "name": "lineWidth",
+      "type": "float"
+    },
+    {
+      "name": "lineWidthRandomRange",
+      "type": "float"
+    },
+    {
+      "name": "luminance",
+      "type": "float"
+    },
+    {
+      "name": "maskTextureFile",
+      "type": "string"
+    },
+    {
+      "name": "maskTextureScrollDragCurve",
+      "type": "float"
+    },
+    {
+      "name": "maskTextureScrollSpeed",
+      "type": "float"
+    },
+    {
+      "name": "maskTextureScrollTime",
+      "type": "float"
+    },
+    {
+      "name": "maxExposure",
+      "type": "float"
+    },
+    {
+      "name": "maxLuminanceScale",
+      "type": "float"
+    },
+    {
+      "name": "minExposure",
+      "type": "float"
+    },
+    {
+      "name": "minLuminanceScale",
+      "type": "float"
+    },
+    {
+      "name": "onlyGlobalWind",
+      "type": "bool"
+    },
+    {
+      "name": "opaque",
+      "type": "bool"
+    },
+    {
+      "name": "randomGatherSeedValue",
+      "type": "uint32"
+    },
+    {
+      "name": "randomGatherType",
+      "type": "uint32"
+    },
+    {
+      "name": "receiveName",
+      "type": "string"
+    },
+    {
+      "name": "shaderType",
+      "type": "uint32"
+    },
+    {
+      "name": "shapeType",
+      "type": "uint32"
+    },
+    {
+      "name": "smokeScatterDirectionDragCurve",
+      "type": "float"
+    },
+    {
+      "name": "smokeScatterDirectionOffsetRate",
+      "type": "float"
+    },
+    {
+      "name": "smokeScatterSinCurveFrequency",
+      "type": "float"
+    },
+    {
+      "name": "smokeScatterSinCurveStartRandom",
+      "type": "bool"
+    },
+    {
+      "name": "smokeScatterSinCurveWidth",
+      "type": "float"
+    },
+    {
+      "name": "smokeScatterSpeedRandomRange",
+      "type": "float"
+    },
+    {
+      "name": "smokeScatterType",
+      "type": "uint32"
+    },
+    {
+      "name": "smokeScreenShaftDelayFrame",
+      "type": "uint32"
+    },
+    {
+      "name": "smokeScreenShaftRandomRange",
+      "type": "float"
+    },
+    {
+      "name": "smokeScreenWidth",
+      "type": "float"
+    },
+    {
+      "name": "smokeScreenWidthRandomRange",
+      "type": "float"
+    },
+    {
+      "name": "sortOffset",
+      "type": "float"
+    },
+    {
+      "name": "1579736809",
+      "type": "bool"
+    },
+    {
+      "name": "textureFile",
+      "type": "string"
+    },
+    {
+      "name": "textureMappingType",
+      "type": "uint32"
+    },
+    {
+      "name": "textureRepeatLength",
+      "type": "float"
+    },
+    {
+      "name": "461345414",
+      "type": "float"
+    },
+    {
+      "name": "4107931628",
+      "type": "float"
+    }
+  ],
+  "inputPorts": [],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "ProgramEffect"
+    }
+  ]
+}

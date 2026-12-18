@@ -1,0 +1,37 @@
+{
+  "name": "FxUpdateSleepControlNode",
+  "properties": [
+    {
+      "name": "cameraDistance",
+      "type": "float"
+    },
+    {
+      "name": "enable",
+      "type": "bool"
+    },
+    {
+      "name": "lodAreaLevelThreshold",
+      "type": "float"
+    },
+    {
+      "name": "lodAreaRadiusSize",
+      "type": "float"
+    },
+    {
+      "name": "sleepType",
+      "type": "uint32"
+    },
+    {
+      "name": "syncVisible",
+      "type": "bool"
+    }
+  ],
+  "inputPorts": [],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Control"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "name": "FxKeyframeVectorNode",
+  "properties": [
+    {
+      "name": "keyframeMethod",
+      "type": "uint32"
+    },
+    {
+      "name": "numW",
+      "type": "uint32"
+    },
+    {
+      "name": "numX",
+      "type": "uint32"
+    },
+    {
+      "name": "numY",
+      "type": "uint32"
+    },
+    {
+      "name": "numZ",
+      "type": "uint32"
+    },
+    {
+      "name": "operatorMethod",
+      "type": "uint32"
+    },
+    {
+      "name": "timeRatio",
+      "type": "uint32"
+    },
+    {
+      "name": "wTimes",
+      "type": "float"
+    },
+    {
+      "name": "wValues",
+      "type": "float"
+    },
+    {
+      "name": "xTimes",
+      "type": "float"
+    },
+    {
+      "name": "xValues",
+      "type": "float"
+    },
+    {
+      "name": "yTimes",
+      "type": "float"
+    },
+    {
+      "name": "yValues",
+      "type": "float"
+    },
+    {
+      "name": "zTimes",
+      "type": "float"
+    },
+    {
+      "name": "zValues",
+      "type": "float"
+    }
+  ],
+  "inputPorts": [
+    {
+      "index": 0,
+      "name": "input",
+      "type": "Vector"
+    }
+  ],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Vector"
+    }
+  ]
+}

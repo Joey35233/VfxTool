@@ -38,7 +38,7 @@
       "type": "uint32"
     },
     {
-      "name": "statisticsWords",
+      "name": "polygonDensity",
       "type": "uint32"
     },
     {

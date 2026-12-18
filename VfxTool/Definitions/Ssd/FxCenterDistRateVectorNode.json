@@ -1,0 +1,55 @@
+{
+  "name": "FxCenterDistRateVectorNode",
+  "properties": [
+    {
+      "name": "enableVectorW",
+      "type": "bool"
+    },
+    {
+      "name": "enableVectorX",
+      "type": "bool"
+    },
+    {
+      "name": "enableVectorY",
+      "type": "bool"
+    },
+    {
+      "name": "enableVectorZ",
+      "type": "bool"
+    },
+    {
+      "name": "farDist",
+      "type": "Vector4"
+    },
+    {
+      "name": "farScale",
+      "type": "Vector4"
+    },
+    {
+      "name": "nearDist",
+      "type": "Vector4"
+    },
+    {
+      "name": "nearScale",
+      "type": "Vector4"
+    },
+    {
+      "name": "poolVectorName",
+      "type": "string"
+    }
+  ],
+  "inputPorts": [
+    {
+      "index": 0,
+      "name": "input",
+      "type": "Vector"
+    }
+  ],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Vector"
+    }
+  ]
+}

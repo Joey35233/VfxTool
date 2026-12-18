@@ -14,15 +14,15 @@
       "type": "bool"
     },
     {
-      "name": "2260070409",
+      "name": "enableMultiSourceMode",
       "type": "bool"
     },
     {
-      "name": "1324659174",
+      "name": "enableRangeDelayMode",
       "type": "bool"
     },
     {
-      "name": "281676584",
+      "name": "enableReferenceParticleHeadPosition",
       "type": "bool"
     },
     {

@@ -1,0 +1,137 @@
+{
+  "name": "FxTrailShapeNode",
+  "properties": [
+    {
+      "name": "alphaExpandingScale",
+      "type": "float"
+    },
+    {
+      "name": "alphaInverse",
+      "type": "bool"
+    },
+    {
+      "name": "alphaPosition",
+      "type": "float"
+    },
+    {
+      "name": "attenuationLengthMax",
+      "type": "float"
+    },
+    {
+      "name": "attenuationLengthMin",
+      "type": "float"
+    },
+    {
+      "name": "attenuationMode",
+      "type": "uint32"
+    },
+    {
+      "name": "autoBoundingBoxMargin",
+      "type": "Vector4"
+    },
+    {
+      "name": "baseSizeScale",
+      "type": "float"
+    },
+    {
+      "name": "boundingBoxType",
+      "type": "uint32"
+    },
+    {
+      "name": "enable",
+      "type": "bool"
+    },
+    {
+      "name": "interpolationMode",
+      "type": "uint32"
+    },
+    {
+      "name": "1630352762",
+      "type": "uint32"
+    },
+    {
+      "name": "localSpace",
+      "type": "bool"
+    },
+    {
+      "name": "manualBoundingBoxOffset",
+      "type": "Vector4"
+    },
+    {
+      "name": "manualBoundingBoxSize",
+      "type": "Vector4"
+    },
+    {
+      "name": "mappingFrameRatio",
+      "type": "uint32"
+    },
+    {
+      "name": "numSimulatedMaxParticle",
+      "type": "uint32"
+    },
+    {
+      "name": "shapeDrag",
+      "type": "bool"
+    },
+    {
+      "name": "sortOffset",
+      "type": "float"
+    },
+    {
+      "name": "3243686304",
+      "type": "bool"
+    },
+    {
+      "name": "textureMapping",
+      "type": "uint32"
+    },
+    {
+      "name": "trailTailNum",
+      "type": "uint32"
+    }
+  ],
+  "inputPorts": [
+    {
+      "index": 0,
+      "name": "input0",
+      "type": "Emit"
+    },
+    {
+      "index": 1,
+      "name": "input1",
+      "type": "Life"
+    },
+    {
+      "index": 2,
+      "name": "input2",
+      "type": "Material"
+    },
+    {
+      "index": 3,
+      "name": "input3",
+      "type": "Vector"
+    },
+    {
+      "index": 4,
+      "name": "input4",
+      "type": "Vector"
+    },
+    {
+      "index": 5,
+      "name": "input5",
+      "type": "Vector"
+    },
+    {
+      "index": 6,
+      "name": "input6",
+      "type": "Vector"
+    }
+  ],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Shape"
+    }
+  ]
+}

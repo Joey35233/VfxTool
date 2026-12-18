@@ -1,0 +1,161 @@
+{
+  "name": "FxTextureMaskMaterialNode",
+  "properties": [
+    {
+      "name": "ambientRate",
+      "type": "float"
+    },
+    {
+      "name": "blendType",
+      "type": "uint32"
+    },
+    {
+      "name": "cameraFadeInFar",
+      "type": "float"
+    },
+    {
+      "name": "cameraFadeInNear",
+      "type": "float"
+    },
+    {
+      "name": "cameraZOffset",
+      "type": "float"
+    },
+    {
+      "name": "directionalLightRate",
+      "type": "float"
+    },
+    {
+      "name": "initRandU",
+      "type": "float"
+    },
+    {
+      "name": "initRandV",
+      "type": "float"
+    },
+    {
+      "name": "maskInitRandU",
+      "type": "float"
+    },
+    {
+      "name": "maskInitRandV",
+      "type": "float"
+    },
+    {
+      "name": "maskScrollSpeedU",
+      "type": "float"
+    },
+    {
+      "name": "maskScrollSpeedURand",
+      "type": "float"
+    },
+    {
+      "name": "maskScrollSpeedV",
+      "type": "float"
+    },
+    {
+      "name": "maskScrollSpeedVRand",
+      "type": "float"
+    },
+    {
+      "name": "maskTextureFile",
+      "type": "string"
+    },
+    {
+      "name": "maxExposure",
+      "type": "float"
+    },
+    {
+      "name": "maxLuminanceScale",
+      "type": "float"
+    },
+    {
+      "name": "minExposure",
+      "type": "float"
+    },
+    {
+      "name": "minLuminanceScale",
+      "type": "float"
+    },
+    {
+      "name": "normalDistortionPix",
+      "type": "float"
+    },
+    {
+      "name": "normalInitRandU",
+      "type": "float"
+    },
+    {
+      "name": "normalInitRandV",
+      "type": "float"
+    },
+    {
+      "name": "normalScrollSpeedU",
+      "type": "float"
+    },
+    {
+      "name": "normalScrollSpeedURand",
+      "type": "float"
+    },
+    {
+      "name": "normalScrollSpeedV",
+      "type": "float"
+    },
+    {
+      "name": "normalScrollSpeedVRand",
+      "type": "float"
+    },
+    {
+      "name": "normalTextureFile",
+      "type": "string"
+    },
+    {
+      "name": "pointLightRate",
+      "type": "float"
+    },
+    {
+      "name": "randomSeed",
+      "type": "uint32"
+    },
+    {
+      "name": "receiveShadowMap",
+      "type": "bool"
+    },
+    {
+      "name": "scrollSpeedU",
+      "type": "float"
+    },
+    {
+      "name": "scrollSpeedURand",
+      "type": "float"
+    },
+    {
+      "name": "scrollSpeedV",
+      "type": "float"
+    },
+    {
+      "name": "scrollSpeedVRand",
+      "type": "float"
+    },
+    {
+      "name": "shaderType",
+      "type": "uint32"
+    },
+    {
+      "name": "softBlendFactor",
+      "type": "float"
+    },
+    {
+      "name": "textureFile",
+      "type": "string"
+    }
+  ],
+  "inputPorts": [],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Material"
+    }
+  ]
+}

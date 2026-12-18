@@ -1,0 +1,23 @@
+{
+  "name": "FxDistanceEmitVectorNode",
+  "properties": [
+    {
+      "name": "correctDistance",
+      "type": "float"
+    }
+  ],
+  "inputPorts": [
+    {
+      "index": 0,
+      "name": "input",
+      "type": "Vector"
+    }
+  ],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "Vector"
+    }
+  ]
+}

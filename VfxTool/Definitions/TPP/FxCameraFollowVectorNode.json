@@ -2,11 +2,11 @@
   "name": "FxCameraFollowVectorNode",
   "properties": [
     {
-      "name": "1943153362",
+      "name": "cameraOffsetPos",
       "type": "Vector4"
     },
     {
-      "name": "449756553",
+      "name": "enableRotateFollow",
       "type": "bool"
     },
     {

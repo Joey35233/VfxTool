@@ -2,19 +2,19 @@
   "name": "FxChildEmitVectorNode",
   "properties": [
     {
-      "name": "3837235309",
+      "name": "childEffectName",
       "type": "string"
     },
     {
-      "name": "4136505470",
+      "name": "createParticleTimeRate",
       "type": "float"
     },
     {
-      "name": "1305041742",
+      "name": "positionVectorName",
       "type": "string"
     },
     {
-      "name": "1865931539",
+      "name": "velocityVectorName",
       "type": "string"
     }
   ],

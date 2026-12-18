@@ -1,0 +1,69 @@
+{
+  "name": "FxSoundCallProgramEffectNode",
+  "properties": [
+    {
+      "name": "enable",
+      "type": "bool"
+    },
+    {
+      "name": "enableFadeOut",
+      "type": "bool"
+    },
+    {
+      "name": "enableLod",
+      "type": "bool"
+    },
+    {
+      "name": "enableMultiSourceMode",
+      "type": "bool"
+    },
+    {
+      "name": "enableRangeDelayMode",
+      "type": "bool"
+    },
+    {
+      "name": "enableReferenceParticleHeadPosition",
+      "type": "bool"
+    },
+    {
+      "name": "294924973",
+      "type": "bool"
+    },
+    {
+      "name": "1863701920",
+      "type": "bool"
+    },
+    {
+      "name": "fadeOutCurveType",
+      "type": "uint32"
+    },
+    {
+      "name": "fadeOutTimeSecond",
+      "type": "float"
+    },
+    {
+      "name": "lodDistance",
+      "type": "float"
+    },
+    {
+      "name": "signalName",
+      "type": "string"
+    },
+    {
+      "name": "soundEvent",
+      "type": "string"
+    },
+    {
+      "name": "soundStop",
+      "type": "string"
+    }
+  ],
+  "inputPorts": [],
+  "outputPorts": [
+    {
+      "index": 0,
+      "name": "output",
+      "type": "ProgramEffect"
+    }
+  ]
+}
