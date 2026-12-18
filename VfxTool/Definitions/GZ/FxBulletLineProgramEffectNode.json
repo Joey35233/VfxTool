@@ -250,7 +250,7 @@
       "type": "float"
     },
     {
-      "name": "1579736809",
+      "name": "startAnimationByDeath",
       "type": "bool"
     },
     {
@@ -266,11 +266,11 @@
       "type": "float"
     },
     {
-      "name": "461345414",
+      "name": "zMinusLineSoftBlendFactor",
       "type": "float"
     },
     {
-      "name": "4107931628",
+      "name": "zPlusLineSoftBlendFactor",
       "type": "float"
     }
   ],
