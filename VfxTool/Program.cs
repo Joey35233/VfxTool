@@ -18,12 +18,16 @@ namespace VfxTool
         private const string GzDefinitionsPath = "GZ/";
 
         public static bool IsVerbose;
+        public static bool isBigEndian;
 
         private const string PathDictionaryName = "vfx_path_dictionary.txt";
         private const string StrDictionaryName = "vfx_string_dictionary.txt";
 
         private const string PathHashDump = "vfx_path_hashdump.txt";
         private const string StrHashDump = "vfx_string_hashdump.txt";
+
+        private const string argVerbose = "-verbose";
+        private const string argBigEndian = "-be";
 
         private static void Main(string[] args)
         {
@@ -37,12 +41,17 @@ namespace VfxTool
 
             var pathHashes = new List<ulong>();
             var strHashes = new List<ulong>();
-
+            
             foreach (var arg in args)
             {
-                if (arg == "-verbose")
+                if (arg.ToLower() == argVerbose)
                 {
                     IsVerbose = true;
+                    break;
+                }
+                else if (arg.ToLower() == argBigEndian)
+                {
+                    isBigEndian = true;
                     break;
                 }
             }
@@ -63,7 +72,10 @@ namespace VfxTool
                         string fileNameWithoutExtension = Path.GetFileNameWithoutExtension(path);
                         string outPath = Path.Combine(Path.GetDirectoryName(path), fileNameWithoutExtension);
 
-                        WriteToBinary(vfx, outPath);
+                        if (isBigEndian)
+                            WriteToBinaryBE(vfx, outPath);
+                        else
+                            WriteToBinary(vfx, outPath);
                         continue;
                     }
 
@@ -71,7 +83,13 @@ namespace VfxTool
                 }
                 else if (fileExtension.Equals(".vfx", StringComparison.OrdinalIgnoreCase))
                 {
-                    var vfx = ReadFromBinary(path, tppDefinitions, gzDefinitions, pathDictionary, strDictionary);
+                    FxVfxFile vfx;
+                    
+                    if (isBigEndian)
+                        vfx = ReadFromBinaryBE(path, tppDefinitions, gzDefinitions, pathDictionary, strDictionary);
+                    else
+                        vfx = ReadFromBinary(path, tppDefinitions, gzDefinitions, pathDictionary, strDictionary);
+                    
                     if (vfx != null)
                     {
                         string outPath = path + ".xml";
@@ -104,10 +122,30 @@ namespace VfxTool
                    .ToDictionary(definition => HashString(definition.name), definition => definition);
         }
 
-        private static FxVfxFile ReadFromBinary(string path, IDictionary<ulong, FxVfxNodeDefinition> tppDefinitions, IDictionary<ulong, FxVfxNodeDefinition> gzDefinitions, Dictionary<ulong, string> pathDictionary, Dictionary<ulong, string> strDictionary)
+        private static FxVfxFile ReadFromBinary(string path, IDictionary<ulong, FxVfxNodeDefinition> tppDefinitions, 
+            IDictionary<ulong, FxVfxNodeDefinition> gzDefinitions, Dictionary<ulong, string> pathDictionary, 
+            Dictionary<ulong, string> strDictionary)
         {
             var vfx = new FxVfxFile(tppDefinitions, gzDefinitions);
-            using (var reader = new BinaryReader(new FileStream(path, FileMode.Open)))
+            var reader = new BinaryReader(new FileStream(path, FileMode.Open));
+            using (reader)
+            {
+                if (vfx.Read(reader, Path.GetFileNameWithoutExtension(path), pathDictionary, strDictionary))
+                {
+                    return vfx;
+                }
+            }
+
+            return null;
+        }
+
+        private static FxVfxFile ReadFromBinaryBE(string path, IDictionary<ulong, FxVfxNodeDefinition> tppDefinitions, 
+            IDictionary<ulong, FxVfxNodeDefinition> gzDefinitions, Dictionary<ulong, string> pathDictionary, 
+            Dictionary<ulong, string> strDictionary)
+        {
+            var vfx = new FxVfxFile(tppDefinitions, gzDefinitions);
+            var reader = new Extensions.BEBinaryReader(new FileStream(path, FileMode.Open));
+            using (reader)
             {
                 if (vfx.Read(reader, Path.GetFileNameWithoutExtension(path), pathDictionary, strDictionary))
                 {
@@ -155,6 +193,14 @@ namespace VfxTool
         private static void WriteToBinary(FxVfxFile vfx, string path)
         {
             using (var writer = new BinaryWriter(new FileStream(path, FileMode.OpenOrCreate)))
+            {
+                vfx.Write(writer);
+            }
+        }
+
+        private static void WriteToBinaryBE(FxVfxFile vfx, string path)
+        {
+            using (var writer = new Extensions.BEBinaryWriter(new FileStream(path, FileMode.OpenOrCreate)))
             {
                 vfx.Write(writer);
             }
