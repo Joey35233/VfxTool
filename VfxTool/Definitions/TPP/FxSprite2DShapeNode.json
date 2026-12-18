@@ -58,7 +58,7 @@
       "type": "uint32"
     },
     {
-      "name": "1429770645",
+      "name": "startPositionIsWorldPosition",
       "type": "bool"
     },
     {
