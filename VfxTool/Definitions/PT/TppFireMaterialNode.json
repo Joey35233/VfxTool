@@ -6,27 +6,27 @@
       "type": "float"
     },
     {
-      "name": "2423181286",
+      "name": "alphaDistrotionXDirectionUVSpeedX",
       "type": "float"
     },
     {
-      "name": "4009276665",
+      "name": "alphaDistrotionXDirectionUVSpeedY",
       "type": "float"
     },
     {
-      "name": "3859416097",
+      "name": "alphaDistrotionXScale",
       "type": "float"
     },
     {
-      "name": "2081862222",
+      "name": "alphaDistrotionYDirectionUVSpeedX",
       "type": "float"
     },
     {
-      "name": "1683226614",
+      "name": "alphaDistrotionYDirectionUVSpeedY",
       "type": "float"
     },
     {
-      "name": "3485213238",
+      "name": "alphaDistrotionYScale",
       "type": "float"
     },
     {
@@ -54,31 +54,31 @@
       "type": "float"
     },
     {
-      "name": "2764508755",
+      "name": "colorDistrotionXDirectionUVSpeedX",
       "type": "float"
     },
     {
-      "name": "684404234",
+      "name": "colorDistrotionXDirectionUVSpeedY",
       "type": "float"
     },
     {
-      "name": "3302530936",
+      "name": "colorDistrotionXScale",
       "type": "float"
     },
     {
-      "name": "4099135489",
+      "name": "colorDistrotionYDirectionUVSpeedX",
       "type": "float"
     },
     {
-      "name": "2985521952",
+      "name": "colorDistrotionYDirectionUVSpeedY",
       "type": "float"
     },
     {
-      "name": "2196652736",
+      "name": "colorDistrotionYScale",
       "type": "float"
     },
     {
-      "name": "2664670646",
+      "name": "colorTextureBlendRate",
       "type": "float"
     },
     {
