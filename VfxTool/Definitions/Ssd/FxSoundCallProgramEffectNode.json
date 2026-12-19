@@ -26,11 +26,11 @@
       "type": "bool"
     },
     {
-      "name": "294924973",
+      "name": "enableSoundEventDependsOnLoopAnimation",
       "type": "bool"
     },
     {
-      "name": "1863701920",
+      "name": "enableSoundEventDependsOnParticleCount",
       "type": "bool"
     },
     {
