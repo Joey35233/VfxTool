@@ -111,6 +111,9 @@
     <None Include="Definitions\GZ\FxDynamicLuminanceMaterialNode.json">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
+    <None Include="Definitions\GZ\FxEffectTimeScaleVectorNode.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
     <None Include="Definitions\GZ\FxFirstLoopOnlyEmitNode.json">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
     </None>
