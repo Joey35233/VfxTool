@@ -2,11 +2,11 @@
   "name": "FxDistortionMaterialNode",
   "properties": [
     {
-      "name": "682375124",
+      "name": "distortionLength",
       "type": "float"
     },
     {
-      "name": "4200016965",
+      "name": "distortionMaxPixel",
       "type": "float"
     },
     {

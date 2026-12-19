@@ -6,35 +6,35 @@
       "type": "float"
     },
     {
-      "name": "2671849047",
+      "name": "alphaAnimationTime0",
       "type": "float"
     },
     {
-      "name": "1784654160",
+      "name": "alphaAnimationTime1",
       "type": "float"
     },
     {
-      "name": "3541083718",
+      "name": "alphaAnimationTime2",
       "type": "float"
     },
     {
-      "name": "3036110595",
+      "name": "alphaAnimationTime3",
       "type": "float"
     },
     {
-      "name": "2871057974",
+      "name": "alphaAnimationValue0",
       "type": "float"
     },
     {
-      "name": "832067329",
+      "name": "alphaAnimationValue1",
       "type": "float"
     },
     {
-      "name": "156218041",
+      "name": "alphaAnimationValue2",
       "type": "float"
     },
     {
-      "name": "246775443",
+      "name": "alphaAnimationValue3",
       "type": "float"
     },
     {
@@ -42,7 +42,7 @@
       "type": "float"
     },
     {
-      "name": "1638327024",
+      "name": "alphaRandomRange",
       "type": "float"
     },
     {
@@ -62,19 +62,19 @@
       "type": "float"
     },
     {
-      "name": "3867353382",
+      "name": "cameraFadeOutFar",
       "type": "float"
     },
     {
-      "name": "1091678553",
+      "name": "cameraFadeOutNear",
       "type": "float"
     },
     {
-      "name": "682375124",
+      "name": "distortionLength",
       "type": "float"
     },
     {
-      "name": "4200016965",
+      "name": "distortionMaxPixel",
       "type": "float"
     },
     {
@@ -82,7 +82,7 @@
       "type": "bool"
     },
     {
-      "name": "4008090826",
+      "name": "enableImmediateDeathByOrbitStop",
       "type": "bool"
     },
     {
@@ -90,7 +90,7 @@
       "type": "bool"
     },
     {
-      "name": "2091167355",
+      "name": "enableTailShrinkAnimation",
       "type": "bool"
     },
     {
@@ -118,7 +118,7 @@
       "type": "bool"
     },
     {
-      "name": "3972950247",
+      "name": "lineOrbitType",
       "type": "uint32"
     },
     {
@@ -126,7 +126,7 @@
       "type": "uint32"
     },
     {
-      "name": "3367782886",
+      "name": "lineUVWH",
       "type": "Vector4"
     },
     {
@@ -134,7 +134,7 @@
       "type": "float"
     },
     {
-      "name": "950484523",
+      "name": "lineWidthRandomRange",
       "type": "float"
     },
     {
@@ -142,19 +142,19 @@
       "type": "float"
     },
     {
-      "name": "561220650",
+      "name": "maskTextureFile",
       "type": "string"
     },
     {
-      "name": "3853317674",
+      "name": "maskTextureScrollDragCurve",
       "type": "float"
     },
     {
-      "name": "4057842158",
+      "name": "maskTextureScrollSpeed",
       "type": "float"
     },
     {
-      "name": "2616684887",
+      "name": "maskTextureScrollTime",
       "type": "float"
     },
     {
@@ -174,7 +174,7 @@
       "type": "float"
     },
     {
-      "name": "1080534280",
+      "name": "onlyGlobalWind",
       "type": "bool"
     },
     {
@@ -202,47 +202,47 @@
       "type": "uint32"
     },
     {
-      "name": "1731846083",
+      "name": "smokeScatterDirectionDragCurve",
       "type": "float"
     },
     {
-      "name": "674898974",
+      "name": "smokeScatterDirectionOffsetRate",
       "type": "float"
     },
     {
-      "name": "2909865467",
+      "name": "smokeScatterSinCurveFrequency",
       "type": "float"
     },
     {
-      "name": "847406022",
+      "name": "smokeScatterSinCurveStartRandom",
       "type": "bool"
     },
     {
-      "name": "3317678621",
+      "name": "smokeScatterSinCurveWidth",
       "type": "float"
     },
     {
-      "name": "3607384875",
+      "name": "smokeScatterSpeedRandomRange",
       "type": "float"
     },
     {
-      "name": "2011094925",
+      "name": "smokeScatterType",
       "type": "uint32"
     },
     {
-      "name": "2015013932",
+      "name": "smokeScreenShaftDelayFrame",
       "type": "uint32"
     },
     {
-      "name": "2928642979",
+      "name": "smokeScreenShaftRandomRange",
       "type": "float"
     },
     {
-      "name": "1898441614",
+      "name": "smokeScreenWidth",
       "type": "float"
     },
     {
-      "name": "3221965433",
+      "name": "smokeScreenWidthRandomRange",
       "type": "float"
     },
     {
@@ -258,11 +258,11 @@
       "type": "string"
     },
     {
-      "name": "3485314171",
+      "name": "textureMappingType",
       "type": "uint32"
     },
     {
-      "name": "2806768360",
+      "name": "textureRepeatLength",
       "type": "float"
     },
     {

@@ -82,7 +82,7 @@
       "type": "bool"
     },
     {
-      "name": "4008090826",
+      "name": "enableImmediateDeathByOrbitStop",
       "type": "bool"
     },
     {
