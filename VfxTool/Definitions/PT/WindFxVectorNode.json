@@ -10,7 +10,7 @@
       "type": "bool"
     },
     {
-      "name": "3591661211",
+      "name": "vectorOutputType",
       "type": "uint32"
     }
   ],

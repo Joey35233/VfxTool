@@ -14,11 +14,11 @@
       "type": "uint32"
     },
     {
-      "name": "2148151615",
+      "name": "checkCategoryChara",
       "type": "bool"
     },
     {
-      "name": "1526691826",
+      "name": "checkCategoryRecoil",
       "type": "bool"
     },
     {
@@ -30,7 +30,7 @@
       "type": "bool"
     },
     {
-      "name": "2577252595",
+      "name": "heightTextureFile",
       "type": "string"
     },
     {
@@ -46,7 +46,7 @@
       "type": "Vector4"
     },
     {
-      "name": "2291032175",
+      "name": "minLimitAngle",
       "type": "uint32"
     },
     {
@@ -58,7 +58,7 @@
       "type": "float"
     },
     {
-      "name": "755338348",
+      "name": "normalTextureFile",
       "type": "string"
     },
     {
@@ -66,15 +66,15 @@
       "type": "uint32"
     },
     {
-      "name": "2297491625",
+      "name": "projectionType",
       "type": "uint32"
     },
     {
-      "name": "2740598589",
+      "name": "scaleOffsetX",
       "type": "float"
     },
     {
-      "name": "1142391332",
+      "name": "scaleOffsetZ",
       "type": "float"
     },
     {
@@ -82,7 +82,7 @@
       "type": "bool"
     },
     {
-      "name": "2726980656",
+      "name": "shaderBindParameter",
       "type": "Vector4"
     },
     {
@@ -94,7 +94,7 @@
       "type": "float"
     },
     {
-      "name": "3335294191",
+      "name": "specularTextureFile",
       "type": "string"
     },
     {
@@ -102,7 +102,7 @@
       "type": "string"
     },
     {
-      "name": "2140236661",
+      "name": "useParticleMatrix",
       "type": "bool"
     }
   ],

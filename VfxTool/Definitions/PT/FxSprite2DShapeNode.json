@@ -6,11 +6,11 @@
       "type": "Vector4"
     },
     {
-      "name": "2436256153",
+      "name": "baseResolutionHeight",
       "type": "uint32"
     },
     {
-      "name": "855581267",
+      "name": "baseResolutionWidth",
       "type": "uint32"
     },
     {
@@ -34,7 +34,7 @@
       "type": "bool"
     },
     {
-      "name": "1517684507",
+      "name": "frontMostDraw",
       "type": "bool"
     },
     {

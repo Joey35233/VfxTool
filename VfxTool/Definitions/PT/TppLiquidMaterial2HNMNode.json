@@ -18,7 +18,7 @@
       "type": "float"
     },
     {
-      "name": "3197405952",
+      "name": "cubeTextureFile",
       "type": "string"
     },
     {
@@ -26,7 +26,7 @@
       "type": "float"
     },
     {
-      "name": "4138820675",
+      "name": "distortionSlide",
       "type": "float"
     },
     {
@@ -38,19 +38,19 @@
       "type": "float"
     },
     {
-      "name": "2061120325",
+      "name": "reflectionFresnelBias",
       "type": "float"
     },
     {
-      "name": "2596156932",
+      "name": "reflectionFresnelDirectionalLightMaxExposure",
       "type": "float"
     },
     {
-      "name": "3862900584",
+      "name": "reflectionFresnelDirectionalLightMaxScale",
       "type": "float"
     },
     {
-      "name": "1139767064",
+      "name": "reflectionFresnelDirectionalLightMinExposure",
       "type": "float"
     },
     {

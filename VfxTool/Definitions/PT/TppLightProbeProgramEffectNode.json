@@ -38,19 +38,19 @@
       "type": "float"
     },
     {
-      "name": "2929870952",
+      "name": "isCameraFadeLod",
       "type": "bool"
     },
     {
-      "name": "1486787463",
+      "name": "outerScaleX",
       "type": "float"
     },
     {
-      "name": "1716949032",
+      "name": "outerScaleY",
       "type": "float"
     },
     {
-      "name": "2326427446",
+      "name": "outerScaleZ",
       "type": "float"
     }
   ],

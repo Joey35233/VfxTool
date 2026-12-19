@@ -18,11 +18,11 @@
       "type": "float"
     },
     {
-      "name": "1804078712",
+      "name": "scrollRotate2Base",
       "type": "float"
     },
     {
-      "name": "4053993707",
+      "name": "scrollRotate2Random",
       "type": "float"
     },
     {
@@ -46,7 +46,7 @@
       "type": "string"
     },
     {
-      "name": "4227848729",
+      "name": "scrollTurbulanceSpeed",
       "type": "float"
     },
     {
@@ -62,15 +62,15 @@
       "type": "string"
     },
     {
-      "name": "1230944882",
+      "name": "textureRotateZAngle",
       "type": "float"
     },
     {
-      "name": "3987323899",
+      "name": "textureUVHeight",
       "type": "float"
     },
     {
-      "name": "858640587",
+      "name": "textureUVWidth",
       "type": "float"
     }
   ],

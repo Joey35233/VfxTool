@@ -14,11 +14,11 @@
       "type": "float"
     },
     {
-      "name": "2530095933",
+      "name": "outputOnlyW",
       "type": "bool"
     },
     {
-      "name": "1699354601",
+      "name": "rayNumber",
       "type": "uint32"
     }
   ]

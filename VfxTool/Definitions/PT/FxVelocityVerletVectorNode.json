@@ -10,7 +10,7 @@
       "type": "uint32"
     },
     {
-      "name": "4001068406",
+      "name": "enablePolygonCache",
       "type": "bool"
     },
     {
@@ -18,15 +18,15 @@
       "type": "uint32"
     },
     {
-      "name": "3718714938",
+      "name": "numBounce",
       "type": "uint32"
     },
     {
-      "name": "3858367482",
+      "name": "polygonCacheOffset",
       "type": "Vector4"
     },
     {
-      "name": "3950664716",
+      "name": "polygonCacheRadius",
       "type": "float"
     },
     {
@@ -34,11 +34,11 @@
       "type": "float"
     },
     {
-      "name": "3727536624",
+      "name": "sleepType",
       "type": "uint32"
     },
     {
-      "name": "3203410907",
+      "name": "sleepVelocity",
       "type": "float"
     }
   ]

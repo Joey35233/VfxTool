@@ -2,7 +2,7 @@
   "name": "FxCenterScrollVectorNode",
   "properties": [
     {
-      "name": "2861610674",
+      "name": "enableRotationShiftPool",
       "type": "bool"
     },
     {

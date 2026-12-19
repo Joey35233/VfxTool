@@ -6,19 +6,19 @@
       "type": "bool"
     },
     {
-      "name": "3401109021",
+      "name": "lodAreaFarSize",
       "type": "float"
     },
     {
-      "name": "3156887810",
+      "name": "lodAreaNearSize",
       "type": "float"
     },
     {
-      "name": "3724899095",
+      "name": "lodAreaRadiusSize",
       "type": "float"
     },
     {
-      "name": "4216678575",
+      "name": "lodCutRate",
       "type": "float"
     },
     {
@@ -26,7 +26,7 @@
       "type": "float"
     },
     {
-      "name": "4076737128",
+      "name": "lodPriorityLevel",
       "type": "uint32"
     }
   ],
