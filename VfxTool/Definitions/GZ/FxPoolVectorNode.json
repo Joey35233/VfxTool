@@ -2,11 +2,11 @@
   "name": "FxPoolVectorNode",
   "properties": [
     {
-      "name": "addPool",
+      "name": "cameraCoordinate",
       "type": "bool"
     },
     {
-      "name": "634736624",
+      "name": "vectorName",
       "type": "string"
     }
   ],

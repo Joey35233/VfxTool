@@ -2,15 +2,7 @@
   "name": "FxSoundCallProgramEffectNode",
   "properties": [
     {
-      "name": "enable",
-      "type": "bool"
-    },
-    {
       "name": "enableFadeOut",
-      "type": "bool"
-    },
-    {
-      "name": "enableLod",
       "type": "bool"
     },
     {
@@ -25,12 +17,20 @@
       "name": "enableReferenceParticleHeadPosition",
       "type": "bool"
     },
+    {
+      "name": "enableSoundEventDependsOnLoopAnimation",
+      "type": "bool"
+    },
+    {
+      "name": "enableSoundEventDependsOnParticleCount",
+      "type": "bool"
+    },
 	  {
       "name": "fadeOutCurveType",
       "type": "uint32"
     },
 	  {
-      "name": "lodDistance",
+      "name": "fadeOutTimeSecond",
       "type": "float"
     },
     {

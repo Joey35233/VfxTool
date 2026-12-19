@@ -78,19 +78,19 @@
       "type": "float"
     },
     {
-      "name": "enable",
-      "type": "bool"
-    },
-    {
       "name": "enableImmediateDeathByOrbitStop",
       "type": "bool"
     },
     {
-      "name": "3191592478",
+      "name": "enableTailAlphaMinDistanceMode",
       "type": "bool"
     },
     {
       "name": "enableTailShrinkAnimation",
+      "type": "bool"
+    },
+    {
+      "name": "enableZMinusLineFadeInOff",
       "type": "bool"
     },
     {

@@ -18,15 +18,15 @@
       "type": "bool"
     },
     {
-      "name": "3356457435",
+      "name": "enableModelVertexColor",
       "type": "bool"
     },
     {
-      "name": "1916919514",
+      "name": "enableUVPort",
       "type": "bool"
     },
     {
-      "name": "1243770145",
+      "name": "invertFace",
       "type": "bool"
     },
     {
@@ -43,14 +43,14 @@
     },
     {
       "name": "modelFile",
-      "type": "StrCode"
+      "type": "PathCode64Ext"
     },
     {
       "name": "numSimulatedMaxParticle",
       "type": "uint32"
     },
     {
-      "name": "239716427",
+      "name": "polygonSort",
       "type": "bool"
     },
     {

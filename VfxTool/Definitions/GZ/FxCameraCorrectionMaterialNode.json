@@ -6,83 +6,83 @@
       "type": "uint32"
     },
     {
-      "name": "607494993",
+      "name": "cameraAngleAlphaScale1",
       "type": "float"
     },
     {
-      "name": "3186344948",
+      "name": "cameraAngleAlphaScale2",
       "type": "float"
     },
     {
-      "name": "1015179868",
+      "name": "cameraAngleAlphaScale3",
       "type": "float"
     },
     {
-      "name": "636437219",
+      "name": "cameraAngleAlphaScale4",
       "type": "float"
     },
     {
-      "name": "61712148",
+      "name": "cameraAngleAlphaX1",
       "type": "float"
     },
     {
-      "name": "2006616130",
+      "name": "cameraAngleAlphaX2",
       "type": "float"
     },
     {
-      "name": "1968464649",
+      "name": "cameraAngleAlphaX3",
       "type": "float"
     },
     {
-      "name": "2548066939",
+      "name": "cameraAngleAlphaX4",
       "type": "float"
     },
     {
-      "name": "4220468991",
+      "name": "cameraAngleSizeScale1",
       "type": "float"
     },
     {
-      "name": "580268846",
+      "name": "cameraAngleSizeScale2",
       "type": "float"
     },
     {
-      "name": "3731503007",
+      "name": "cameraAngleSizeScale3",
       "type": "float"
     },
     {
-      "name": "633951271",
+      "name": "cameraAngleSizeScale4",
       "type": "float"
     },
     {
-      "name": "1759788148",
+      "name": "cameraAngleSizeX1",
       "type": "float"
     },
     {
-      "name": "1788980476",
+      "name": "cameraAngleSizeX2",
       "type": "float"
     },
     {
-      "name": "4273359573",
+      "name": "cameraAngleSizeX3",
       "type": "float"
     },
     {
-      "name": "49122293",
+      "name": "cameraAngleSizeX4",
       "type": "float"
     },
     {
-      "name": "480098159",
+      "name": "cameraNormalBackAlpha",
       "type": "float"
     },
     {
-      "name": "2410673177",
+      "name": "cameraNormalEdgeAlphaOffset",
       "type": "float"
     },
     {
-      "name": "2648852009",
+      "name": "cameraNormalExponentFactor",
       "type": "float"
     },
     {
-      "name": "373957993",
+      "name": "cameraNormalFrontAlpha",
       "type": "float"
     },
     {
@@ -94,7 +94,7 @@
       "type": "float"
     },
     {
-      "name": "2079815021",
+      "name": "proceduralEmissionPower",
       "type": "float"
     },
     {

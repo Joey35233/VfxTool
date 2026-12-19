@@ -6,8 +6,8 @@
       "type": "float"
     },
     {
-      "name": "method",
-      "type": "int8"
+      "name": "oldMethod",
+      "type": "bool"
     },
     {
       "name": "scale",

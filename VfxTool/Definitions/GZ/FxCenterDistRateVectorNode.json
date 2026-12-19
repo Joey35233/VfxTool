@@ -2,19 +2,19 @@
   "name": "FxCenterDistRateVectorNode",
   "properties": [
     {
-      "name": "3342545297",
+      "name": "enableVectorW",
       "type": "bool"
     },
     {
-      "name": "2882738667",
+      "name": "enableVectorX",
       "type": "bool"
     },
     {
-      "name": "3838874333",
+      "name": "enableVectorY",
       "type": "bool"
     },
     {
-      "name": "793885922",
+      "name": "enableVectorZ",
       "type": "bool"
     },
     {
@@ -34,7 +34,7 @@
       "type": "Vector4"
     },
     {
-      "name": "951165574",
+      "name": "poolVectorName",
       "type": "string"
     }
   ],

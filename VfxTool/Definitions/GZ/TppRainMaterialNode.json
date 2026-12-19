@@ -6,7 +6,7 @@
       "type": "bool"
     },
     {
-      "name": "932816269",
+      "name": "ambientOffset",
       "type": "Vector4"
     },
     {
@@ -18,23 +18,23 @@
       "type": "float"
     },
     {
-      "name": "3554327734",
+      "name": "diffuseTextureFile",
       "type": "string"
     },
     {
-      "name": "2823869891",
+      "name": "newLightSearch",
       "type": "bool"
     },
     {
-      "name": "4084937760",
+      "name": "newLightSearchBoundingSize",
       "type": "Vector4"
     },
     {
-      "name": "3131672011",
+      "name": "newLightSearchOffset",
       "type": "Vector4"
     },
     {
-      "name": "755338348",
+      "name": "normalTextureFile",
       "type": "string"
     },
     {

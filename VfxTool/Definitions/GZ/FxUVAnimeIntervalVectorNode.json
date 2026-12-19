@@ -2,7 +2,7 @@
   "name": "FxUVAnimeIntervalVectorNode",
   "properties": [
     {
-      "name": "3954139986",
+      "name": "animationFrame",
       "type": "float"
     },
     {
@@ -18,11 +18,11 @@
       "type": "uint32"
     },
     {
-      "name": "flipU",
+      "name": "randomFlipU",
       "type": "bool"
     },
     {
-      "name": "flipV",
+      "name": "randomFlipV",
       "type": "bool"
     },
     {

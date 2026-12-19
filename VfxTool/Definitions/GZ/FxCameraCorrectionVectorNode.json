@@ -2,7 +2,7 @@
   "name": "FxCameraCorrectionVectorNode",
   "properties": [
     {
-      "name": "1005946506",
+      "name": "attenuationTimeScale",
       "type": "float"
     },
     {
@@ -14,27 +14,27 @@
       "type": "float"
     },
     {
-      "name": "584270736",
+      "name": "rotateDirectionAxisEnablePriorityCut",
       "type": "bool"
     },
     {
-      "name": "3030680779",
+      "name": "rotateDirectionAxisScaleLookUp",
       "type": "float"
     },
     {
-      "name": "1455601537",
+      "name": "rotateDirectionAxisScaleSideTurned",
       "type": "float"
     },
     {
-      "name": "2352781344",
+      "name": "rotateDirectionMoveScaleSideMax",
       "type": "float"
     },
     {
-      "name": "2014801352",
+      "name": "rotateDirectionMoveScaleZMax",
       "type": "float"
     },
     {
-      "name": "1042617715",
+      "name": "rotateDirectionScaleBase",
       "type": "float"
     }
   ],

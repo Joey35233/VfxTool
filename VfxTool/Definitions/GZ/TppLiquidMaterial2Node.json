@@ -22,7 +22,7 @@
       "type": "float"
     },
     {
-      "name": "4138820675",
+      "name": "distortionSlide",
       "type": "float"
     },
     {
@@ -34,15 +34,15 @@
       "type": "float"
     },
     {
-      "name": "2061120325",
+      "name": "refrectionFresnelBias",
       "type": "float"
     },
     {
-      "name": "4291145388",
+      "name": "refrectionFresnelPower",
       "type": "float"
     },
     {
-      "name": "3528319072",
+      "name": "refrectionFresnelScale",
       "type": "float"
     },
     {

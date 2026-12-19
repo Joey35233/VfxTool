@@ -10,7 +10,7 @@
       "type": "float"
     },
     {
-      "name": "4016390765",
+      "name": "forceRandomRange",
       "type": "float"
     },
     {
@@ -22,11 +22,11 @@
       "type": "bool"
     },
     {
-      "name": "3639639741",
+      "name": "outerIsUniformInterval",
       "type": "bool"
     },
     {
-      "name": "3870721126",
+      "name": "outerRangeOnly",
       "type": "bool"
     },
     {
@@ -42,7 +42,7 @@
       "type": "float"
     },
     {
-      "name": "95707891",
+      "name": "spreadRot",
       "type": "Vector4"
     }
   ],

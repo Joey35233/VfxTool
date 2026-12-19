@@ -2,7 +2,7 @@
   "name": "FxReceiveNumEmitNode",
   "properties": [
     {
-      "name": "3983510104",
+      "name": "numParticleBuffer",
       "type": "uint32"
     },
     {

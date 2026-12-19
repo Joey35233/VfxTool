@@ -6,7 +6,7 @@
       "type": "float"
     },
     {
-      "name": "820984601",
+      "name": "distanceDecayType",
       "type": "uint32"
     },
     {

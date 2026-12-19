@@ -2,7 +2,7 @@
   "name": "TppConstantSkyMaterialNode",
   "properties": [
     {
-      "name": "3367020610",
+      "name": "fogGain",
       "type": "float"
     },
     {

@@ -7,22 +7,22 @@
     },
     {
       "name": "modelFile",
-      "type": "StrCode"
+      "type": "PathCode64Ext"
     },
     {
       "name": "shaderType",
       "type": "uint32"
     },
     {
-      "name": "1946233019",
+      "name": "textureFileAlbedo",
       "type": "string"
     },
     {
-      "name": "1996420350",
+      "name": "textureFileNormal",
       "type": "string"
     },
     {
-      "name": "4061420722",
+      "name": "textureFileReflection",
       "type": "string"
     }
   ],

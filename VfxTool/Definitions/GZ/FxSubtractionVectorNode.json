@@ -2,23 +2,23 @@
   "name": "FxSubtractionVectorNode",
   "properties": [
     {
-      "name": "secondMaskW",
+      "name": "maskW",
       "type": "bool"
     },
     {
-      "name": "secondMaskX",
+      "name": "maskX",
       "type": "bool"
     },
     {
-      "name": "secondMaskY",
+      "name": "maskY",
       "type": "bool"
     },
     {
-      "name": "secondMaskZ",
+      "name": "maskZ",
       "type": "bool"
     },
     {
-      "name": "maskValue",
+      "name": "scale",
       "type": "float"
     }
   ],

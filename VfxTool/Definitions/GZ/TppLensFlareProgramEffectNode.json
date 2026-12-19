@@ -10,8 +10,8 @@
       "type": "uint32"
     },
     {
-      "name": "2802200992",
-      "type": "StrCode"
+      "name": "lensFlareDataSet",
+      "type": "PathCode64Ext"
     },
     {
       "name": "lensFlareName",
@@ -22,7 +22,7 @@
       "type": "float"
     },
     {
-      "name": "641919330",
+      "name": "luminousTemperature",
       "type": "float"
     },
     {
@@ -30,7 +30,7 @@
       "type": "float"
     },
     {
-      "name": "737704731",
+      "name": "numFlare",
       "type": "uint32"
     },
     {
@@ -42,15 +42,15 @@
       "type": "string"
     },
     {
-      "name": "852104428",
+      "name": "useLimitDistanceOfShapes",
       "type": "bool"
     },
     {
-      "name": "1124949394",
+      "name": "visibleAngle",
       "type": "float"
     },
     {
-      "name": "4166394991",
+      "name": "zCheckMargin",
       "type": "float"
     }
   ],
