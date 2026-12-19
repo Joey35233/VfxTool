@@ -114,7 +114,7 @@
       "type": "uint32"
     },
     {
-      "name": "983221902",
+      "name": "lineOrbitParabolaLimitDistance",
       "type": "float"
     },
     {
