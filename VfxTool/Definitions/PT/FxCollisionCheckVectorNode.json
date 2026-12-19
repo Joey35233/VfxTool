@@ -2,7 +2,7 @@
   "name": "FxCollisionCheckVectorNode",
   "properties": [
     {
-      "name": "2616983441",
+      "name": "createHitChildName",
       "type": "string"
     },
     {
@@ -10,7 +10,7 @@
       "type": "uint32"
     },
     {
-      "name": "1305041742",
+      "name": "positionVectorName",
       "type": "string"
     },
     {
@@ -18,7 +18,7 @@
       "type": "float"
     },
     {
-      "name": "1865931539",
+      "name": "velocityVectorName",
       "type": "string"
     }
   ]

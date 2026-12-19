@@ -2,7 +2,7 @@
   "name": "FxCollisionCheckVectorNode",
   "properties": [
     {
-      "name": "2616983441",
+      "name": "createHitChildName",
       "type": "string"
     },
     {
